@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>인터랙티브 유리창 서리 시뮬레이터 v4</title>
+  <style>
+    /* =========================================================================
+       1. 기본 리셋 및 모바일 풀스크린 레이아웃
+       ========================================================================= */
+    :root {
+      --bg-dark: #060910;
+      --glass-bg: rgba(12, 16, 24, 0.78);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --accent: #e2e8f0;
+      --accent-active: #ffffff;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      overscroll-behavior: none;
+    }
+
+    #glCanvas {
+      display: block;
+      width: 100%;
+      height: 100dvh;
+      touch-action: none;
+      cursor: crosshair;
+    }
+
+    /* =========================================================================
+       2. 상단 결빙률 HUD 배지 & 초기 안내 힌트
+       ========================================================================= */
+    #hudBadge {
+      position: fixed;
+      top: max(14px, env(safe-area-inset-top));
+      right: max(14px, env(safe-area-inset-right));
+      z-index: 16;
+      pointer-events: none;
+      background: rgba(12, 16, 24, 0.68);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--glass-border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #f1f5f9;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.01em;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.42);
+    }
+
+    #hintPill {
+      position: fixed;
+      top: 44%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 15;
+      pointer-events: none;
+      background: rgba(12, 16, 24, 0.76);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      padding: 11px 20px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #f8fafc;
+      white-space: nowrap;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    #hintPill.hidden {
+      opacity: 0;
+      transform: translate(-50%, -58%) scale(0.95);
+    }
+
+    /* =========================================================================
+       3. 접기/펼치기 설정 팝오버 (⚙️)
+       ========================================================================= */
+    #settingsPopover {
+      position: fixed;
+      left: 50%;
+      bottom: calc(max(14px, env(safe-area-inset-bottom)) + 112px);
+      transform: translateX(-50%) translateY(10px);
+      width: min(92vw, 420px);
+      z-index: 25;
+      background: rgba(12, 16, 24, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      padding: 14px 16px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    #settingsPopover.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .popover-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .control-row {
+      margin-bottom: 11px;
+    }
+
+    .control-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-bottom: 5px;
+    }
+
+    .control-val {
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.28);
+      outline: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #f8fafc;
+      border: 2px solid #0f172a;
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.45);
+      cursor: pointer;
+    }
+
+    /* =========================================================================
+       4. 하단 다크 글래스모피즘 컨트롤 독
+       ========================================================================= */
+    .bottom-dock {
+      position: fixed;
+      left: 50%;
+      bottom: max(14px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      width: min(92vw, 420px);
+      z-index: 20;
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 9px 10px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .action-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 10px;
+      border-radius: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      flex: 1;
+      min-height: 38px;
+      white-space: nowrap;
+      transition: background 0.16s ease, transform 0.1s ease, border-color 0.16s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    .btn-melt {
+      background: rgba(248, 113, 113, 0.16);
+      border-color: rgba(248, 113, 113, 0.34);
+      color: #fecaca;
+    }
+
+    .btn-freeze {
+      background: rgba(226, 232, 240, 0.18);
+      border-color: rgba(226, 232, 240, 0.34);
+      color: #ffffff;
+    }
+
+    .btn-gear {
+      flex: 0 0 42px;
+      padding: 9px 0;
+      font-size: 15px;
+    }
+
+    .btn-gear.active {
+      background: rgba(255, 255, 255, 0.24);
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .segment-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 3px;
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 4px;
+      border-radius: 9px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .seg-btn.active {
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    }
+
+    /* WebGL 예외 처리 화면 */
+    #errorBox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: #060910;
+      color: #f8fafc;
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="glCanvas"></canvas>
+
+  <!-- 상단 결빙률 HUD -->
+  <div id="hudBadge">결빙률 0%</div>
+
+  <!-- 초기 인터랙션 안내 -->
+  <div id="hintPill">유리를 문지르거나 창틀부터 얼려보세요</div>
+
+  <!-- 설정 팝오버 -->
+  <div id="settingsPopover" aria-hidden="true">
+    <div class="popover-title">
+      <span>서리 설정</span>
+    </div>
+
+    <div class="control-row">
+      <div class="control-label">
+        <span>확산 속도</span>
+        <span class="control-val" id="valSpeed">1.0x</span>
+      </div>
+      <input type="range" id="sliderSpeed" min="0.4" max="2.0" step="0.1" value="1.0" />
+    </div>
+
+    <div class="control-row">
+      <div class="control-label">
+        <span>노멀 번짐 폭</span>
+        <span class="control-val" id="valNormalWidth">1.2x</span>
+      </div>
+      <input type="range" id="sliderNormalWidth" min="0.5" max="2.5" step="0.1" value="1.2" />
+    </div>
+
+    <div class="control-row">
+      <div class="control-label">
+        <span>굴절 강도</span>
+        <span class="control-val" id="valRefract">1.0x</span>
+      </div>
+      <input type="range" id="sliderRefract" min="0.3" max="2.0" step="0.1" value="1.0" />
+    </div>
+
+    <div class="control-row">
+      <div class="control-label">
+        <span>얼음 투명도</span>
+        <span class="control-val" id="valTransparency">62%</span>
+      </div>
+      <input type="range" id="sliderTransparency" min="0.35" max="0.85" step="0.01" value="0.62" />
+    </div>
+  </div>
+
+  <!-- 하단 컨트롤 독 -->
+  <div class="bottom-dock">
+    <div class="action-row">
+      <button type="button" class="btn btn-melt" id="btnMelt">🔥 녹이기</button>
+      <button type="button" class="btn btn-freeze" id="btnFreezeAll">❄️ 전체 얼리기</button>
+      <button type="button" class="btn btn-gear" id="btnGear" aria-label="설정 열기">⚙️</button>
+    </div>
+
+    <div class="segment-bar" role="tablist" aria-label="디버그 뷰">
+      <button type="button" class="seg-btn active" data-mode="0">최종 결과</button>
+      <button type="button" class="seg-btn" data-mode="1">노멀맵</button>
+      <button type="button" class="seg-btn" data-mode="2">필드/마스크</button>
+    </div>
+  </div>
+
+  <!-- WebGL 에러 박스 -->
+  <div id="errorBox">
+    <div>
+      <h2 style="font-size:18px; margin-bottom:8px;">WebGL을 초기화할 수 없습니다</h2>
+      <p id="errorMsg" style="font-size:13px; color:#94a3b8; line-height:1.5;"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. DOM 요소 & 파라미터 상태
+      // =========================================================================
+      const glCanvas        = document.getElementById('glCanvas');
+      const hudBadge        = document.getElementById('hudBadge');
+      const hintPill        = document.getElementById('hintPill');
+      const settingsPopover = document.getElementById('settingsPopover');
+      const btnMelt         = document.getElementById('btnMelt');
+      const btnFreezeAll    = document.getElementById('btnFreezeAll');
+      const btnGear         = document.getElementById('btnGear');
+      const segButtons      = document.querySelectorAll('.seg-btn');
+      const errorBox        = document.getElementById('errorBox');
+      const errorMsg        = document.getElementById('errorMsg');
+
+      function showError(msg) {
+        errorMsg.textContent = msg;
+        errorBox.style.display = 'flex';
+      }
+
+      const params = {
+        spreadSpeed: 1.0,
+        normalWidth: 1.2,
+        refractStrength: 1.0,
+        iceTransparency: 0.62,
+        viewMode: 0, // 0: 최종 결과, 1: 노멀맵, 2: 필드/마스크
+        isMelting: false
+      };
+
+      let hintHidden = false;
+      function hideHint() {
+        if (!hintHidden) {
+          hintHidden = true;
+          hintPill.classList.add('hidden');
+        }
+      }
+
+      // =========================================================================
+      // 2. 아치형 창문 SDF (JS & GLSL 완벽 동기화)
+      // =========================================================================
+      let currentAspect = 0.6;
+
+      function getWindowParams(aspect) {
+        const halfW = Math.min(aspect * 0.41, 0.36);
+        const halfH = 0.41;
+        const yOff = 0.03;
+        return { halfW, halfH, yOff };
+      }
+
+      function sdArchJS(u, v, aspect) {
+        const px = (u - 0.5) * aspect;
+        const py = v - 0.5;
+        const { halfW, halfH, yOff } = getWindowParams(aspect);
+        const qx = Math.abs(px);
+        const qy = py - yOff;
+        const rectTop = halfH - halfW;
+        if (qy > rectTop) {
+          return Math.hypot(qx, qy - rectTop) - halfW;
+        }
+        return Math.max(qx - halfW, -halfH - qy);
+      }
+
+
+      // 결빙 시간은 이웃 칸을 통해 전달된다. 결정과 얼음막은 각 칸에 고정된다.
+      const GRID_W = 64;
+      const GRID_H = 96;
+      const GRID_SIZE = GRID_W * GRID_H;
+      const gridInside = new Uint8Array(GRID_SIZE);
+      const freezeAt = new Float32Array(GRID_SIZE);
+      const phase = new Uint8Array(GRID_SIZE);
+      const variation = new Float32Array(GRID_SIZE);
+      const offsetX = new Float32Array(GRID_SIZE);
+      const offsetY = new Float32Array(GRID_SIZE);
+      const neighbors = [
+        [-1, 0], [1, 0], [0, -1], [0, 1],
+        [-1, -1], [-1, 1], [1, -1], [1, 1]
+      ];
+      let totalInsideCells = 1;
+      let frozenCellCount = 0;
+      let pendingCells = 0;
+      let lastPct = -1;
+      let frostTime = 0;
+      let frostVisibility = 1;
+
+      const BUF_W = 512;
+      const BUF_H = 768;
+      const frostCanvas = document.createElement('canvas');
+      frostCanvas.width = BUF_W;
+      frostCanvas.height = BUF_H;
+      const fctx = frostCanvas.getContext('2d', { alpha: false });
+      let bufferDirty = true;
+
+      function rebuildWindowGrid() {
+        totalInsideCells = 0;
+        frozenCellCount = 0;
+        pendingCells = 0;
+        for (let i = 0; i < GRID_SIZE; i++) {
+          const u = (i % GRID_W + 0.5) / GRID_W;
+          const v = (Math.floor(i / GRID_W) + 0.5) / GRID_H;
+          const inside = sdArchJS(u, v, currentAspect) < 0;
+          gridInside[i] = Number(inside);
+          if (inside) {
+            totalInsideCells++;
+            if (phase[i] === 3) frozenCellCount++;
+            else if (Number.isFinite(freezeAt[i])) pendingCells++;
+          } else {
+            freezeAt[i] = Infinity;
+            phase[i] = 0;
+          }
+        }
+        updateHud();
+      }
+
+      function updateHud() {
+        const pct = Math.round(100 * frozenCellCount * frostVisibility / Math.max(1, totalInsideCells));
+        if (pct !== lastPct) {
+          lastPct = pct;
+          hudBadge.textContent = `결빙률 ${pct}%`;
+        }
+      }
+
+      function clearAllFrost() {
+        fctx.globalCompositeOperation = 'source-over';
+        fctx.fillStyle = '#000';
+        fctx.fillRect(0, 0, BUF_W, BUF_H);
+        freezeAt.fill(Infinity);
+        phase.fill(0);
+        pendingCells = 0;
+        frozenCellCount = 0;
+        frostTime = 0;
+        frostVisibility = 1;
+        bufferDirty = true;
+        updateHud();
+      }
+
+      clearAllFrost();
+
+      function stampFrost(u, v, radius, strength) {
+        fctx.save();
+        fctx.translate(u * BUF_W, (1 - v) * BUF_H);
+        fctx.scale(BUF_W / (BUF_H * currentAspect), 1);
+        fctx.globalCompositeOperation = 'lighter';
+        const field = fctx.createRadialGradient(0, 0, 0, 0, 0, radius);
+        field.addColorStop(0, 'rgba(220, 0, 245, ' + strength + ')');
+        field.addColorStop(0.52, 'rgba(183, 0, 204, ' + strength * 0.68 + ')');
+        field.addColorStop(1, 'rgba(183, 0, 204, 0)');
+        fctx.fillStyle = field;
+        fctx.fillRect(-radius, -radius, radius * 2, radius * 2);
+        fctx.restore();
+        bufferDirty = true;
+      }
+
+      function scheduleCell(idx, time) {
+        if (!gridInside[idx] || time >= freezeAt[idx]) return;
+        if (!Number.isFinite(freezeAt[idx])) {
+          pendingCells++;
+          variation[idx] = Math.random();
+          offsetX[idx] = Math.random() - 0.5;
+          offsetY[idx] = Math.random() - 0.5;
+        }
+        freezeAt[idx] = time;
+      }
+
+      function seedFrost(u, v, strength, delay = 0) {
+        if (sdArchJS(u, v, currentAspect) >= 0) return false;
+        const gx = Math.min(GRID_W - 1, Math.floor(u * GRID_W));
+        const gy = Math.min(GRID_H - 1, Math.floor(v * GRID_H));
+        let index = -1;
+        let nearest = Infinity;
+        for (let y = Math.max(0, gy - 1); y <= Math.min(GRID_H - 1, gy + 1); y++) {
+          for (let x = Math.max(0, gx - 1); x <= Math.min(GRID_W - 1, gx + 1); x++) {
+            const candidate = y * GRID_W + x;
+            const distance = Math.hypot(((x + 0.5) / GRID_W - u) * currentAspect, (y + 0.5) / GRID_H - v);
+            if (!gridInside[candidate] || distance >= nearest) continue;
+            index = candidate;
+            nearest = distance;
+          }
+        }
+        if (index < 0) return false;
+        params.isMelting = false;
+        hideHint();
+        scheduleCell(index, frostTime + delay);
+        if (delay === 0) stampFrost(u, v, 12 * strength, 0.50);
+        return true;
+      }
+
+      function stepSimulation(dt) {
+        if (params.isMelting) {
+          frostVisibility = Math.max(0, frostVisibility - dt / 0.65);
+          if (frostVisibility === 0) {
+            params.isMelting = false;
+            clearAllFrost();
+          }
+          updateHud();
+          return;
+        }
+
+        frostVisibility = Math.min(1, frostVisibility + dt * 6);
+        frostTime += dt * params.spreadSpeed;
+        if (pendingCells > 0) {
+          for (let idx = 0; idx < GRID_SIZE; idx++) {
+            if (!gridInside[idx] || phase[idx] === 3 || freezeAt[idx] > frostTime) continue;
+            const x = idx % GRID_W;
+            const y = Math.floor(idx / GRID_W);
+            const u = (x + 0.5 + offsetX[idx] * 0.76) / GRID_W;
+            const v = (y + 0.5 + offsetY[idx] * 0.76) / GRID_H;
+            const age = frostTime - freezeAt[idx];
+            const grain = variation[idx];
+            const radius = 11 + grain * 4;
+            if (phase[idx] === 0) {
+              phase[idx] = 1;
+              stampFrost(u, v, radius * 0.84, 0.30);
+              for (const [dx, dy] of neighbors) {
+                const nx = x + dx;
+                const ny = y + dy;
+                if (nx < 0 || nx >= GRID_W || ny < 0 || ny >= GRID_H) continue;
+                const step = Math.hypot(dx * currentAspect / GRID_W, dy / GRID_H);
+                const surface = Math.sin(nx * 0.34 + ny * 0.10) * Math.cos(ny * 0.29 - nx * 0.16);
+                const delay = step * (16 + 7 * grain + 12 * surface);
+                scheduleCell(ny * GRID_W + nx, frostTime + delay);
+              }
+            }
+            if (phase[idx] === 1 && age >= 0.19) {
+              phase[idx] = 2;
+              stampFrost(u, v, radius, 0.42);
+            }
+            if (phase[idx] === 2 && age >= 0.51) {
+              phase[idx] = 3;
+              stampFrost(u, v, radius * 1.11, 0.34);
+              frozenCellCount++;
+              pendingCells--;
+            }
+          }
+        }
+        updateHud();
+      }
+
+
+      function triggerFreezeAll() {
+        // 아치와 양옆, 아래쪽에서 얼기 시작해 가운데 맑은 영역을 좁힌다.
+        const { halfW, halfH, yOff } = getWindowParams(currentAspect);
+        const setback = 0.013;
+        const archBase = halfH - halfW;
+        for (let i = 0; i <= 14; i++) {
+          const t = i / 14;
+          const angle = t * Math.PI;
+          const archX = Math.cos(angle) * (halfW - setback);
+          const archY = archBase + Math.sin(angle) * (halfW - setback);
+          const sideY = -halfH + setback + t * (archBase + halfH - setback);
+          const bottomX = (t * 2 - 1) * (halfW - setback);
+          const delay = t * 0.36 + Math.random() * 0.17;
+          seedFrost(0.5 + archX / currentAspect, 0.5 + yOff + archY, 1, delay * 0.58);
+          seedFrost(0.5 - (halfW - setback) / currentAspect, 0.5 + yOff + sideY, 1, 0.15 + delay);
+          seedFrost(0.5 + (halfW - setback) / currentAspect, 0.5 + yOff + sideY, 1, 0.12 + delay);
+          seedFrost(0.5 + bottomX / currentAspect, 0.5 + yOff - halfH + setback, 1, 0.22 + delay * 0.55);
+        }
+      }
+
+      // =========================================================================
+      // 8. 6-Pass WebGL1 파이프라인 초기화 (모든 FBO: RGBA UNSIGNED_BYTE)
+      //    Pass 1: 겨울 밤 씬 -> sceneFBO
+      //    Pass 2-3: 씬 가우시안 블러 -> blurHFBO -> blurVFBO
+      //    Pass 4-5: 서리 버퍼 넓은 가우시안 블러 -> frostWideHFBO -> frostWideVFBO
+      //    Pass 6: 최종 순수 광학 반투명 얼음 유리 셰이더
+      // =========================================================================
+      const gl = glCanvas.getContext('webgl', {
+        alpha: false,
+        antialias: false,
+        depth: false,
+        stencil: false,
+        preserveDrawingBuffer: false,
+        powerPreference: 'high-performance'
+      }) || glCanvas.getContext('experimental-webgl');
+
+      if (!gl) {
+        showError('현재 브라우저 또는 기기에서 WebGL1을 지원하지 않습니다.');
+        return;
+      }
+
+      function compileShader(type, src) {
+        const s = gl.createShader(type);
+        gl.shaderSource(s, src);
+        gl.compileShader(s);
+        if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+          const log = gl.getShaderInfoLog(s);
+          gl.deleteShader(s);
+          throw new Error('Shader compile error:\n' + log);
+        }
+        return s;
+      }
+
+      function createProgram(vsSrc, fsSrc) {
+        const vs = compileShader(gl.VERTEX_SHADER, vsSrc);
+        const fs = compileShader(gl.FRAGMENT_SHADER, fsSrc);
+        const prog = gl.createProgram();
+        gl.attachShader(prog, vs);
+        gl.attachShader(prog, fs);
+        gl.linkProgram(prog);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+          throw new Error('Program link error:\n' + gl.getProgramInfoLog(prog));
+        }
+        return prog;
+      }
+
+      const COMMON_VS = `
+        attribute vec2 aPos;
+        varying vec2 vUv;
+        void main() {
+          vUv = aPos * 0.5 + 0.5;
+          gl_Position = vec4(aPos, 0.0, 1.0);
+        }
+      `;
+
+      // [Pass 1] 동적 겨울 밤 씬 (보름달, 눈발, 하단 따뜻한 주황/골드 도시 보케)
+      const SCENE_FS = `
+        precision highp float;
+        varying vec2 vUv;
+        uniform vec2 uRes;
+        uniform float uTime;
+
+        float hash21(vec2 p) {
+          p = fract(p * vec2(123.34, 456.21));
+          p += dot(p, p + 45.32);
+          return fract(p.x * p.y);
+        }
+
+        float bokeh(vec2 p, vec2 pos, float r, float blur) {
+          return 1.0 - smoothstep(r - blur, r, length(p - pos));
+        }
+
+        float snowLayer(vec2 p, float scale, float speed, float seed) {
+          p.y += uTime * speed;
+          p.x += sin(uTime * 0.45 + p.y * 2.2 + seed) * 0.07;
+          vec2 gv = fract(p * scale) - 0.5;
+          vec2 id = floor(p * scale);
+          float n = hash21(id + seed);
+          if (n < 0.78) return 0.0;
+          vec2 offs = vec2(fract(n * 31.7) - 0.5, fract(n * 67.3) - 0.5) * 0.6;
+          float r = mix(0.024, 0.070, fract(n * 19.1));
+          return (1.0 - smoothstep(r * 0.2, r, length(gv - offs))) * mix(0.35, 0.88, fract(n * 89.4));
+        }
+
+        void main() {
+          float aspect = uRes.x / uRes.y;
+          vec2 p = (vUv - 0.5) * vec2(aspect, 1.0);
+          float halfW = min(aspect * 0.41, 0.36);
+
+          // 깊은 겨울 밤하늘
+          vec3 skyTop = vec3(0.018, 0.032, 0.075);
+          vec3 skyMid = vec3(0.042, 0.072, 0.145);
+          vec3 skyBot = vec3(0.075, 0.095, 0.155);
+          vec3 col = mix(skyBot, skyMid, smoothstep(0.0, 0.48, vUv.y));
+          col = mix(col, skyTop, smoothstep(0.48, 1.0, vUv.y));
+
+          // 미세한 별빛
+          vec2 starId = floor(p * 42.0);
+          float starN = hash21(starId);
+          if (starN > 0.985 && vUv.y > 0.45) {
+            float tw = 0.55 + 0.45 * sin(uTime * 2.2 + starN * 50.0);
+            vec2 starOffset = fract(p * 42.0) - 0.5;
+            float starSpot = 1.0 - smoothstep(0.045, 0.14, length(starOffset));
+            col += vec3(0.85, 0.92, 1.0) * tw * starSpot * 0.52;
+          }
+
+          // 우상단 밝은 백색 보름달
+          vec2 moonPos = vec2(halfW * 0.38, 0.21);
+          float moonDist = length(p - moonPos);
+          float moonDisc = (1.0 - smoothstep(0.054, 0.068, moonDist));
+          float moonHalo = exp(-moonDist * 4.2) * 0.55 + exp(-moonDist * 1.5) * 0.20;
+          col += vec3(0.85, 0.90, 0.98) * moonHalo;
+          col = mix(col, vec3(0.99, 0.99, 1.0), moonDisc * 0.98);
+
+          // 하단 도시 건물 실루엣
+          float bx = floor((vUv.x + 0.08) * 15.0);
+          float bh = 0.10 + hash21(vec2(bx, 4.1)) * 0.12;
+          float bMask = (1.0 - smoothstep(bh - 0.008, bh + 0.012, vUv.y));
+          col = mix(col, vec3(0.016, 0.020, 0.034), bMask * 0.90);
+
+          // 하단 따뜻한 앰버/오렌지/골드 도시 보케 (파란 필터 없음을 확인하는 핵심 광원)
+          vec3 bokehSum = vec3(0.0);
+          for (int i = 0; i < 14; i++) {
+            float fi = float(i);
+            float lx = (hash21(vec2(fi, 1.7)) - 0.5) * halfW * 1.95;
+            float ly = -0.37 + hash21(vec2(fi, 5.3)) * 0.28;
+            float lr = 0.028 + hash21(vec2(fi, 9.1)) * 0.056;
+            float tw = 0.82 + 0.18 * sin(uTime * (0.7 + fract(fi * 0.37)) + fi * 2.3);
+            float b = bokeh(p, vec2(lx, ly), lr, lr * 0.43);
+            vec3 warmCol = mix(vec3(1.0, 0.48, 0.14), vec3(1.0, 0.82, 0.40), hash21(vec2(fi, 2.9)));
+            bokehSum += warmCol * b * 0.52 * tw;
+          }
+          col += bokehSum;
+
+          // 부드럽게 흩날리는 눈발
+          float snow = snowLayer(p, 5.8, 0.052, 1.0) * 0.78
+                     + snowLayer(p, 10.2, 0.034, 17.3) * 0.42;
+          col += vec3(0.92, 0.95, 0.99) * snow;
+
+          gl_FragColor = vec4(col, 1.0);
+        }
+      `;
+
+      // [Pass 2, 3, 4, 5] 분리형 9-탭 가우시안 블러
+      const BLUR_FS = `
+        precision highp float;
+        varying vec2 vUv;
+        uniform sampler2D uTex;
+        uniform vec2 uDir;
+
+        void main() {
+          vec4 sum = texture2D(uTex, vUv) * 0.227027;
+          sum += texture2D(uTex, clamp(vUv + uDir * 1.384615, 0.001, 0.999)) * 0.316216;
+          sum += texture2D(uTex, clamp(vUv - uDir * 1.384615, 0.001, 0.999)) * 0.316216;
+          sum += texture2D(uTex, clamp(vUv + uDir * 3.230769, 0.001, 0.999)) * 0.070270;
+          sum += texture2D(uTex, clamp(vUv - uDir * 3.230769, 0.001, 0.999)) * 0.070270;
+          gl_FragColor = sum;
+        }
+      `;
+
+      // [Pass 6] 최종 순수 광학 반투명 얼음 유리 셰이더
+      const FINAL_FS = `
+        precision highp float;
+        varying vec2 vUv;
+
+        uniform sampler2D uSceneTex;
+        uniform sampler2D uBlurTex;
+        uniform sampler2D uFrostTex;
+        uniform sampler2D uFrostWideTex;
+        uniform vec2 uRes;
+        uniform vec2 uBufRes;
+        uniform float uTime;
+        uniform float uNormalWidth;
+        uniform float uRefractStrength;
+        uniform float uTransparency;
+        uniform float uFrostVisibility;
+        uniform int uViewMode;
+
+        float hash21(vec2 p) {
+          p = fract(p * vec2(123.34, 456.21));
+          p += dot(p, p + 45.32);
+          return fract(p.x * p.y);
+        }
+
+        float valueNoise(vec2 p) {
+          vec2 i = floor(p);
+          vec2 f = fract(p);
+          f = f * f * (3.0 - 2.0 * f);
+          float a = hash21(i);
+          float b = hash21(i + vec2(1.0, 0.0));
+          float c = hash21(i + vec2(0.0, 1.0));
+          float d = hash21(i + vec2(1.0, 1.0));
+          return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+        }
+
+        // 서로 다른 방향으로 뻗는 얼음 결정 다발이 겹쳐 두꺼운 얼음 면을 만든다.
+        vec3 iceFacets(vec2 surface) {
+          vec2 p = surface * vec2(26.0, 29.0);
+          vec2 cell = floor(p);
+          vec2 local = fract(p);
+          vec3 ice = vec3(0.0);
+          for (int y = -1; y <= 1; y++) {
+            for (int x = -1; x <= 1; x++) {
+              vec2 offset = vec2(float(x), float(y));
+              vec2 address = cell + offset;
+              float random = hash21(address + 8.7);
+              vec2 center = 0.14 + 0.72 * vec2(hash21(address), hash21(address + 18.4));
+              vec2 delta = local - center - offset;
+              float angle = random * 6.283185;
+              vec2 axis = vec2(cos(angle), sin(angle));
+              float along = dot(delta, axis) / (0.63 + 0.39 * random);
+              float across = dot(delta, vec2(-axis.y, axis.x));
+              float breadth = 0.40 * (1.0 - smoothstep(-0.43, 0.94, along));
+              float blade = (1.0 - smoothstep(0.48, 1.0, abs(across) / max(0.04, breadth))) *
+                smoothstep(-0.82, -0.38, along) * (1.0 - smoothstep(0.64, 0.95, along));
+              float layer = abs(fract((along - abs(across) * 0.87) * (2.6 + random * 2.0)) - 0.5);
+              float feather = blade * (1.0 - smoothstep(0.065, 0.24, layer));
+              float spine = blade * (1.0 - smoothstep(0.012, 0.06, abs(across)));
+              vec3 cluster = vec3(
+                blade * (0.30 + random * 0.45) + feather * 0.23 + spine * 0.20,
+                feather * 0.78 + spine * 0.42,
+                blade * smoothstep(0.13, 0.48, abs(across))
+              );
+              ice = max(ice, cluster);
+            }
+          }
+          float grain = valueNoise(surface * 103.0 + 20.3);
+          return clamp(vec3(ice.x + grain * 0.25, ice.y, ice.z * (0.6 + grain * 0.4)), 0.0, 1.0);
+        }
+
+        float sdArchWindow(vec2 uv, float aspect) {
+          vec2 p = (uv - 0.5) * vec2(aspect, 1.0);
+          float halfW = min(aspect * 0.41, 0.36);
+          float halfH = 0.41;
+          float yOff = 0.03;
+          vec2 q = vec2(abs(p.x), p.y - yOff);
+          float rectTop = halfH - halfW;
+          if (q.y > rectTop) {
+            return length(vec2(q.x, q.y - rectTop)) - halfW;
+          }
+          return max(q.x - halfW, -halfH - q.y);
+        }
+
+        void main() {
+          float aspect = uRes.x / uRes.y;
+          float winDist = sdArchWindow(vUv, aspect);
+          float frameMask = smoothstep(-0.0025, 0.0025, winDist);
+          float innerShadow = (1.0 - smoothstep(0.0, 0.055, max(0.0, -winDist))) * (1.0 - frameMask);
+
+          vec3 frostSharp = texture2D(uFrostTex, vUv).rgb * uFrostVisibility;
+          vec3 frostWide  = texture2D(uFrostWideTex, vUv).rgb * uFrostVisibility;
+
+          vec2 surface = (vUv - 0.5) * vec2(aspect, 1.0);
+          float base = mix(frostWide.r, frostSharp.r, 0.73);
+          float brokenEdge = (valueNoise(surface * 76.0) - 0.5) * 0.22
+            + (valueNoise(surface * 219.0 + 8.4) - 0.5) * 0.11;
+          float filmField = smoothstep(0.073, 0.245, base + brokenEdge * clamp(base * 6.5, 0.0, 1.0));
+          float thickness = smoothstep(0.08, 0.68, mix(frostWide.b, frostSharp.b, 0.53)) * filmField;
+          vec3 facets = vec3(0.0);
+          if (filmField > 0.005) facets = iceFacets(surface);
+          float crystalFacet = clamp(facets.x * 0.73 + facets.y * 0.38, 0.0, 1.0) * filmField;
+
+          // [디버그 뷰 2] 필드/마스크 (RGB 채널 시각화)
+          if (uViewMode == 2) {
+            vec3 maskVis = vec3(filmField, crystalFacet, thickness);
+            vec3 dbg = mix(maskVis, vec3(0.02, 0.025, 0.035), frameMask);
+            gl_FragColor = vec4(dbg, 1.0);
+            return;
+          }
+
+          // -------------------------------------------------------------------
+          // 중앙→외곽 강도 그라데이션을 갖는 평면 결정 노멀맵 추출
+          // 1) 넓은 스텝의 uFrostWideTex 기울기: 외곽으로 스르륵 번지며 클러스터 자연 병합
+          // 2) 결정판과 미세한 표면 결에서 생기는 국소 기울기
+          // 3) 고주파 미세 얼음 알갱이(Micro-Grain)
+          // -------------------------------------------------------------------
+          vec2 wideStep = (vec2(4.5, 4.5) * uNormalWidth) / uBufRes;
+          float wL = texture2D(uFrostWideTex, clamp(vUv - vec2(wideStep.x, 0.0), 0.001, 0.999)).r;
+          float wR = texture2D(uFrostWideTex, clamp(vUv + vec2(wideStep.x, 0.0), 0.001, 0.999)).r;
+          float wB = texture2D(uFrostWideTex, clamp(vUv - vec2(0.0, wideStep.y), 0.001, 0.999)).r;
+          float wT = texture2D(uFrostWideTex, clamp(vUv + vec2(0.0, wideStep.y), 0.001, 0.999)).r;
+          vec2 wideGrad = vec2(wL - wR, wB - wT) * (1.35 * uNormalWidth);
+
+          vec2 sharpGrad = vec2(
+            valueNoise(surface * 94.0 + 6.9) - 0.5,
+            valueNoise(surface * 94.0 + 18.1) - 0.5
+          ) * (0.14 * crystalFacet);
+
+          vec2 grainUv = vUv * vec2(aspect, 1.0) * 265.0;
+          vec2 grainA = mat2(0.87, -0.50, 0.50, 0.87) * grainUv;
+          vec2 grainB = mat2(0.64, 0.77, -0.77, 0.64) * grainUv;
+          vec2 microGrain = vec2(
+            valueNoise(grainA) - 0.5,
+            valueNoise(grainB + vec2(17.3, 31.7)) - 0.5
+          ) * (0.055 * filmField + 0.07 * crystalFacet);
+
+          vec3 normal = normalize(vec3(
+            (wideGrad.x * uFrostVisibility + sharpGrad.x + microGrain.x) * uRefractStrength,
+            (wideGrad.y * uFrostVisibility + sharpGrad.y + microGrain.y) * uRefractStrength,
+            1.0
+          ));
+
+          // [디버그 뷰 1] 노멀맵 시각화
+          if (uViewMode == 1) {
+            vec3 nVis = mix(normal * 0.5 + 0.5, vec3(0.02, 0.025, 0.035), frameMask);
+            gl_FragColor = vec4(nVis, 1.0);
+            return;
+          }
+
+          // -------------------------------------------------------------------
+          // [최종 결과] 순수 광학 반투명 서리 유리 (파란 필터 0%, 쌩 흰색 날림 0%)
+          // -------------------------------------------------------------------
+          float frostPresence = clamp(max(filmField, max(crystalFacet, thickness)), 0.0, 1.0);
+
+          // 노멀 기반 배경 굴절 + 날카로운 결정 각면의 아주 미세한 색분산
+          vec2 refractOffset = normal.xy * (0.026 * uRefractStrength * (0.35 + 0.65 * frostPresence));
+          vec2 disp = refractOffset * (0.07 * crystalFacet);
+          vec2 uvR = clamp(vUv + refractOffset + disp, 0.002, 0.998);
+          vec2 uvG = clamp(vUv + refractOffset,        0.002, 0.998);
+          vec2 uvB = clamp(vUv + refractOffset - disp, 0.002, 0.998);
+
+          vec3 sharpBg = vec3(
+            texture2D(uSceneTex, uvR).r,
+            texture2D(uSceneTex, uvG).g,
+            texture2D(uSceneTex, uvB).b
+          );
+          vec3 diffusedBg = vec3(
+            texture2D(uBlurTex, uvR).r,
+            texture2D(uBlurTex, uvG).g,
+            texture2D(uBlurTex, uvB).b
+          );
+
+          // 얼음 두께에 따라 선명한 배경 -> 가우시안 블러 산란 배경으로 자연스럽게 전환
+          float blurAmount = smoothstep(0.04, 0.88, filmField * 0.33 + thickness * 0.93);
+          vec3 transmitted = mix(sharpBg, diffusedBg, blurAmount);
+
+          // 순수 간유리 산란: 색을 덮어씌우지 않고, 두꺼운 곳만 채도를 살짝 빼며 은은한 무채색 확산
+          float bgLuma = dot(diffusedBg, vec3(0.299, 0.587, 0.114));
+          vec3 frostedScatter = mix(transmitted, vec3(bgLuma * 0.96 + 0.14), (1.0 - uTransparency) * 0.48 * thickness);
+
+          // 결정 엣지/패싯의 맑은 무채색 반사 (달빛 방향)
+          float halfW = min(aspect * 0.41, 0.36);
+          vec2 moonPos = vec2(halfW * 0.38, 0.21);
+          vec2 p = (vUv - 0.5) * vec2(aspect, 1.0);
+          vec3 lightDir = normalize(vec3(moonPos - p, 0.70));
+          vec3 viewDir  = vec3(0.0, 0.0, 1.0);
+          vec3 halfVec  = normalize(lightDir + viewDir);
+
+          float spec = pow(max(dot(normal, halfVec), 0.0), 46.0) * (crystalFacet * 0.65 + filmField * 0.08);
+          float fresnel = pow(1.0 - max(dot(normal, viewDir), 0.0), 3.0) * (crystalFacet * 0.45 + filmField * 0.25);
+
+          float plateLight = clamp(0.42 + 0.50 * facets.x + 0.22 * facets.y - 0.12 * facets.z, 0.0, 1.0);
+          vec3 iceColor = mix(vec3(0.34, 0.43, 0.53), vec3(0.90, 0.95, 0.99), plateLight);
+          float iceOpacity = clamp(filmField * (0.11 + 0.18 * facets.y) +
+            thickness * (0.58 + 0.23 * facets.x), 0.0, 1.0);
+          iceOpacity *= mix(1.30, 0.72, uTransparency);
+          vec3 glassCol = mix(frostedScatter, iceColor, iceOpacity);
+          glassCol += vec3(0.93, 0.97, 1.0) * (spec * 0.13 + fresnel * 0.18);
+
+          // 부드러운 필름 숄더 (탁한 회색 눌림 없이 하이라이트만 자연스럽게 보호)
+          glassCol = glassCol / (1.0 + max(glassCol - vec3(0.88), vec3(0.0)) * 0.65);
+
+          // 아치형 창틀 음영 & 다크 프레임 합성
+          glassCol *= (1.0 - innerShadow * 0.55);
+          float bevel = (1.0 - smoothstep(0.002, 0.012, abs(winDist - 0.004))) * 0.18;
+          vec3 frameCol = vec3(0.025, 0.032, 0.045) + vec3(0.18, 0.21, 0.26) * bevel;
+          vec3 finalCol = mix(glassCol, frameCol, frameMask);
+
+          gl_FragColor = vec4(finalCol, 1.0);
+        }
+      `;
+
+      let sceneProg, blurProg, finalProg;
+      try {
+        sceneProg = createProgram(COMMON_VS, SCENE_FS);
+        blurProg  = createProgram(COMMON_VS, BLUR_FS);
+        finalProg = createProgram(COMMON_VS, FINAL_FS);
+      } catch (e) {
+        showError(e.message);
+        return;
+      }
+
+      const quadBuf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([
+        -1, -1,  1, -1, -1,  1,
+        -1,  1,  1, -1,  1,  1
+      ]), gl.STATIC_DRAW);
+
+      function bindQuad(prog) {
+        const loc = gl.getAttribLocation(prog, 'aPos');
+        gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+        gl.enableVertexAttribArray(loc);
+        gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      }
+
+      function createFBO(w, h) {
+        const tex = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+
+        const fbo = gl.createFramebuffer();
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+        gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        return { fbo, tex, w, h };
+      }
+
+      function destroyFBO(obj) {
+        if (!obj) return;
+        gl.deleteFramebuffer(obj.fbo);
+        gl.deleteTexture(obj.tex);
+      }
+
+      let sceneFBO = null;
+      let blurHFBO = null;
+      let blurVFBO = null;
+      const frostWideHFBO = createFBO(256, 384);
+      const frostWideVFBO = createFBO(256, 384);
+
+      const frostTex = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, frostTex);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+
+      function uploadFrostBuffer() {
+        gl.bindTexture(gl.TEXTURE_2D, frostTex);
+        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, frostCanvas);
+        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+        bufferDirty = false;
+      }
+
+      uploadFrostBuffer();
+
+      const uSceneRes  = gl.getUniformLocation(sceneProg, 'uRes');
+      const uSceneTime = gl.getUniformLocation(sceneProg, 'uTime');
+
+      const uBlurTex = gl.getUniformLocation(blurProg, 'uTex');
+      const uBlurDir = gl.getUniformLocation(blurProg, 'uDir');
+
+      const uFinalSceneTex       = gl.getUniformLocation(finalProg, 'uSceneTex');
+      const uFinalBlurTex        = gl.getUniformLocation(finalProg, 'uBlurTex');
+      const uFinalFrostTex       = gl.getUniformLocation(finalProg, 'uFrostTex');
+      const uFinalFrostWideTex   = gl.getUniformLocation(finalProg, 'uFrostWideTex');
+      const uFinalRes            = gl.getUniformLocation(finalProg, 'uRes');
+      const uFinalBufRes         = gl.getUniformLocation(finalProg, 'uBufRes');
+      const uFinalTime           = gl.getUniformLocation(finalProg, 'uTime');
+      const uFinalNormalWidth    = gl.getUniformLocation(finalProg, 'uNormalWidth');
+      const uFinalRefractStr     = gl.getUniformLocation(finalProg, 'uRefractStrength');
+      const uFinalTransparency   = gl.getUniformLocation(finalProg, 'uTransparency');
+      const uFinalFrostVisibility = gl.getUniformLocation(finalProg, 'uFrostVisibility');
+      const uFinalViewMode       = gl.getUniformLocation(finalProg, 'uViewMode');
+
+      function resize() {
+        const rect = glCanvas.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2, 1440 / Math.max(1, rect.width, rect.height));
+        const w = Math.max(1, Math.floor(rect.width * dpr));
+        const h = Math.max(1, Math.floor(rect.height * dpr));
+        if (sceneFBO && sceneFBO.w === w && sceneFBO.h === h) return;
+        glCanvas.width = w;
+        glCanvas.height = h;
+        currentAspect = w / h;
+
+        destroyFBO(sceneFBO);
+        destroyFBO(blurHFBO);
+        destroyFBO(blurVFBO);
+
+        sceneFBO = createFBO(w, h);
+        const bw = Math.max(2, Math.floor(w * 0.5));
+        const bh = Math.max(2, Math.floor(h * 0.5));
+        blurHFBO = createFBO(bw, bh);
+        blurVFBO = createFBO(bw, bh);
+
+        rebuildWindowGrid();
+      }
+
+      window.addEventListener('resize', resize);
+      window.addEventListener('orientationchange', () => setTimeout(resize, 150));
+
+      // =========================================================================
+      // 9. 모바일 터치 & 드래그 인터랙션
+      // =========================================================================
+      let activePointerId = null;
+      let lastDragUv = null;
+
+      function getPointerUv(e) {
+        const rect = glCanvas.getBoundingClientRect();
+        const u = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+        const v = Math.max(0, Math.min(1, 1.0 - (e.clientY - rect.top) / rect.height));
+        return [u, v];
+      }
+
+      glCanvas.addEventListener('pointerdown', (e) => {
+        if (activePointerId !== null || e.button !== 0) return;
+        e.preventDefault();
+        activePointerId = e.pointerId;
+        glCanvas.setPointerCapture(e.pointerId);
+        const [u, v] = getPointerUv(e);
+        lastDragUv = [u, v];
+        seedFrost(u, v, 1.0);
+      });
+
+      glCanvas.addEventListener('pointermove', (e) => {
+        if (e.pointerId !== activePointerId || !lastDragUv) return;
+        e.preventDefault();
+        const [u, v] = getPointerUv(e);
+        const du = u - lastDragUv[0];
+        const dv = v - lastDragUv[1];
+        const distance = Math.hypot(du * currentAspect, dv);
+        const spacing = 0.026;
+        const count = Math.floor(distance / spacing);
+        for (let i = 1; i <= count; i++) {
+          const fraction = i * spacing / distance;
+          seedFrost(lastDragUv[0] + du * fraction, lastDragUv[1] + dv * fraction, 0.65);
+        }
+        if (count > 0) {
+          const fraction = count * spacing / distance;
+          lastDragUv = [lastDragUv[0] + du * fraction, lastDragUv[1] + dv * fraction];
+        }
+      });
+
+      function endPointer(e) {
+        if (e.pointerId !== activePointerId) return;
+        activePointerId = null;
+        lastDragUv = null;
+      }
+
+      glCanvas.addEventListener('pointerup', endPointer);
+      glCanvas.addEventListener('pointercancel', endPointer);
+      glCanvas.addEventListener('lostpointercapture', endPointer);
+
+      // =========================================================================
+      // 10. UI 컨트롤 바인딩
+      // =========================================================================
+      btnMelt.addEventListener('click', () => {
+        if (pendingCells || frozenCellCount) params.isMelting = true;
+      });
+
+      btnFreezeAll.addEventListener('click', triggerFreezeAll);
+
+      btnGear.addEventListener('click', () => {
+        const open = settingsPopover.classList.toggle('open');
+        btnGear.classList.toggle('active', open);
+        settingsPopover.setAttribute('aria-hidden', String(!open));
+      });
+
+      segButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          segButtons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          params.viewMode = parseInt(btn.dataset.mode, 10);
+        });
+      });
+
+      const sliderSpeed        = document.getElementById('sliderSpeed');
+      const sliderNormalWidth  = document.getElementById('sliderNormalWidth');
+      const sliderRefract      = document.getElementById('sliderRefract');
+      const sliderTransparency = document.getElementById('sliderTransparency');
+
+      const valSpeed        = document.getElementById('valSpeed');
+      const valNormalWidth  = document.getElementById('valNormalWidth');
+      const valRefract      = document.getElementById('valRefract');
+      const valTransparency = document.getElementById('valTransparency');
+
+      sliderSpeed.addEventListener('input', (e) => {
+        params.spreadSpeed = parseFloat(e.target.value);
+        valSpeed.textContent = params.spreadSpeed.toFixed(1) + 'x';
+      });
+
+      sliderNormalWidth.addEventListener('input', (e) => {
+        params.normalWidth = parseFloat(e.target.value);
+        valNormalWidth.textContent = params.normalWidth.toFixed(1) + 'x';
+      });
+
+      sliderRefract.addEventListener('input', (e) => {
+        params.refractStrength = parseFloat(e.target.value);
+        valRefract.textContent = params.refractStrength.toFixed(1) + 'x';
+      });
+
+      sliderTransparency.addEventListener('input', (e) => {
+        params.iceTransparency = parseFloat(e.target.value);
+        valTransparency.textContent = Math.round(params.iceTransparency * 100) + '%';
+      });
+
+      // =========================================================================
+      // 11. 메인 60fps 6-Pass 렌더 루프
+      // =========================================================================
+      let lastTime = performance.now();
+      let lastNormalWidth = 0;
+
+      function animate(now) {
+        const dt = Math.min(0.05, (now - lastTime) * 0.001);
+        lastTime = now;
+        const tSec = now * 0.001;
+
+        stepSimulation(dt);
+        const refreshWideFrost = bufferDirty || lastNormalWidth !== params.normalWidth;
+        if (bufferDirty) {
+          uploadFrostBuffer();
+        }
+
+        // [Pass 1] 겨울 밤 씬 -> sceneFBO
+        gl.bindFramebuffer(gl.FRAMEBUFFER, sceneFBO.fbo);
+        gl.viewport(0, 0, sceneFBO.w, sceneFBO.h);
+        gl.useProgram(sceneProg);
+        bindQuad(sceneProg);
+        gl.uniform2f(uSceneRes, sceneFBO.w, sceneFBO.h);
+        gl.uniform1f(uSceneTime, tSec);
+        gl.drawArrays(gl.TRIANGLES, 0, 6);
+
+        // [Pass 2] 씬 가로 블러 -> blurHFBO
+        gl.bindFramebuffer(gl.FRAMEBUFFER, blurHFBO.fbo);
+        gl.viewport(0, 0, blurHFBO.w, blurHFBO.h);
+        gl.useProgram(blurProg);
+        bindQuad(blurProg);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, sceneFBO.tex);
+        gl.uniform1i(uBlurTex, 0);
+        gl.uniform2f(uBlurDir, 6.0 / blurHFBO.w, 0.0);
+        gl.drawArrays(gl.TRIANGLES, 0, 6);
+
+        // [Pass 3] 씬 세로 블러 -> blurVFBO
+        gl.bindFramebuffer(gl.FRAMEBUFFER, blurVFBO.fbo);
+        gl.viewport(0, 0, blurVFBO.w, blurVFBO.h);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, blurHFBO.tex);
+        gl.uniform1i(uBlurTex, 0);
+        gl.uniform2f(uBlurDir, 0.0, 6.0 / blurVFBO.h);
+        gl.drawArrays(gl.TRIANGLES, 0, 6);
+
+        if (refreshWideFrost) {
+          // [Pass 4] 서리 버퍼 넓은 가로 블러 -> frostWideHFBO
+          const wideSpread = 3.2 * params.normalWidth;
+          gl.bindFramebuffer(gl.FRAMEBUFFER, frostWideHFBO.fbo);
+          gl.viewport(0, 0, frostWideHFBO.w, frostWideHFBO.h);
+          gl.activeTexture(gl.TEXTURE0);
+          gl.bindTexture(gl.TEXTURE_2D, frostTex);
+          gl.uniform1i(uBlurTex, 0);
+          gl.uniform2f(uBlurDir, wideSpread / frostWideHFBO.w, 0.0);
+          gl.drawArrays(gl.TRIANGLES, 0, 6);
+
+          // [Pass 5] 서리 버퍼 넓은 세로 블러 -> frostWideVFBO
+          gl.bindFramebuffer(gl.FRAMEBUFFER, frostWideVFBO.fbo);
+          gl.viewport(0, 0, frostWideVFBO.w, frostWideVFBO.h);
+          gl.activeTexture(gl.TEXTURE0);
+          gl.bindTexture(gl.TEXTURE_2D, frostWideHFBO.tex);
+          gl.uniform1i(uBlurTex, 0);
+          gl.uniform2f(uBlurDir, 0.0, wideSpread / frostWideVFBO.h);
+          gl.drawArrays(gl.TRIANGLES, 0, 6);
+          lastNormalWidth = params.normalWidth;
+        }
+
+        // [Pass 6] 최종 순수 광학 반투명 얼음 유리 -> 화면 출력
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        gl.viewport(0, 0, glCanvas.width, glCanvas.height);
+        gl.useProgram(finalProg);
+        bindQuad(finalProg);
+
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, sceneFBO.tex);
+        gl.uniform1i(uFinalSceneTex, 0);
+
+        gl.activeTexture(gl.TEXTURE1);
+        gl.bindTexture(gl.TEXTURE_2D, blurVFBO.tex);
+        gl.uniform1i(uFinalBlurTex, 1);
+
+        gl.activeTexture(gl.TEXTURE2);
+        gl.bindTexture(gl.TEXTURE_2D, frostTex);
+        gl.uniform1i(uFinalFrostTex, 2);
+
+        gl.activeTexture(gl.TEXTURE3);
+        gl.bindTexture(gl.TEXTURE_2D, frostWideVFBO.tex);
+        gl.uniform1i(uFinalFrostWideTex, 3);
+
+        gl.uniform2f(uFinalRes, glCanvas.width, glCanvas.height);
+        gl.uniform2f(uFinalBufRes, BUF_W, BUF_H);
+        gl.uniform1f(uFinalTime, tSec);
+        gl.uniform1f(uFinalNormalWidth, params.normalWidth);
+        gl.uniform1f(uFinalRefractStr, params.refractStrength);
+        gl.uniform1f(uFinalTransparency, params.iceTransparency);
+        gl.uniform1f(uFinalFrostVisibility, frostVisibility);
+        gl.uniform1i(uFinalViewMode, params.viewMode);
+
+        gl.drawArrays(gl.TRIANGLES, 0, 6);
+        requestAnimationFrame(animate);
+      }
+
+      window.onload = function () {
+        resize();
+        lastTime = performance.now();
+        requestAnimationFrame(animate);
+      };
+    })();
+  </script>
+</body>
+</html>
