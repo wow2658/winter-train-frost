@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-窓に触れると、その場所に雪の結晶ができる。霜が広がるにつれて駅の明かりがにじみ、氷の割れる音がする。
-
-**[v45 を体験](https://wow2658.github.io/winter-train-frost/?lang=ja)**
-
 - [45のバージョンと4つの試作を体験](https://wow2658.github.io/winter-train-frost/play/?lang=ja)
 - [v2〜v46の開発記録（韓国語）](README.md#개발-기록)
 
 ![スマホ、折りたたみ端末、タブレット、PCで開いた列車の窓](previews/winter-train-v39-responsive.png)
 
-指で窓をなぞっても霜が育つ。凍ったまま、**白く曇った氷**と**透明な氷**を切り替えられる。
+窓をクリックしたり、タップしたり、すっとドラッグしたりすると霜が広がるエフェクトを作ってみました。<br>
+氷は**白く曇った氷**と**透明な氷**の2種類を作りました。
 
-霜の広がりがゆっくりになると、氷の割れる音が弱まり、縁で細い枝が伸びる音に変わる。
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=ja)
+
+簡単そうに見えるんですが、まだワンクリックではできないですね……結局50回も直しました。
 
 ローカルで試すには、リポジトリをダウンロードしてブラウザーで [index.html](index.html) を開く。以前のバージョンの HTML は [versions フォルダー](versions/) にある。
 

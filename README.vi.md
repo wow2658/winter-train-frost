@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-Chạm vào cửa sổ, một bông tuyết sẽ mọc ngay tại đó. Khi sương giá lan ra, ánh đèn nhà ga mờ đi và băng phát ra tiếng rạn.
-
-**[Thử v45](https://wow2658.github.io/winter-train-frost/?lang=vi)**
-
 - [Thử 45 phiên bản và 4 mẫu thử](https://wow2658.github.io/winter-train-frost/play/?lang=vi)
 - [Nhật ký phát triển từ v2 đến v46](#nhật-ký-phát-triển)
 
 ![Cửa sổ tàu trên điện thoại, thiết bị gập, máy tính bảng và máy tính](previews/winter-train-v39-responsive.png)
 
-Vuốt kính để sương giá lan rộng. Khi cửa sổ đang đóng băng, có thể chuyển giữa **băng mờ** và **băng trong**.
+Mình làm một hiệu ứng sương giá lan trên cửa sổ khi bạn nhấp, chạm hoặc vuốt qua mặt kính.<br>
+Mình làm hai kiểu, **băng mờ** và **băng trong**.
 
-Khi sương giá lan chậm lại, tiếng rạn dịu xuống rồi chuyển thành tiếng các nhánh nhỏ mọc ở rìa.
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=vi)
+
+Nhìn thì đơn giản, nhưng đến giờ mình vẫn chưa làm được chỉ với một cú nhấp… Cuối cùng phải sửa tới 50 lần.
 
 Để thử trên máy, tải kho mã nguồn rồi mở [index.html](index.html) bằng trình duyệt. Các bản trước nằm trong [thư mục versions](versions/).
 

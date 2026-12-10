@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-Tippe auf die Scheibe und an dieser Stelle wächst eine Schneeflocke. Während sich der Reif ausbreitet, verschwimmen die Bahnhofslichter und das Eis knackt.
-
-**[v45 ausprobieren](https://wow2658.github.io/winter-train-frost/?lang=de)**
-
 - [45 Versionen und 4 Prototypen ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de)
 - [Entwicklungsjournal von v2 bis v46](#entwicklungsjournal)
 
 ![Das Zugfenster auf Handy, Faltgerät, Tablet und PC](previews/winter-train-v39-responsive.png)
 
-Streiche über die Scheibe, damit mehr Reif wächst. Auf derselben gefrorenen Scheibe kannst du zwischen **mattem Eis** und **klarem Eis** umschalten.
+Ich habe einen Effekt gebaut, bei dem sich Reif auf der Scheibe ausbreitet, wenn man darauf klickt, sie antippt oder darüberstreicht.<br>
+Es gibt zwei Varianten, **mattes Eis** und **klares Eis**.
 
-Wenn sich der Reif langsamer ausbreitet, geht das Knacken in das leisere Geräusch der kleinen Zweige am Rand über.
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=de)
+
+Sieht einfach aus, aber mit einem Klick kriege ich das immer noch nicht hin … Ich habe ganze 50 Mal daran gefeilt.
 
 Lade das Repository herunter und öffne [index.html](index.html) im Browser, um das Fenster lokal auszuprobieren. Frühere Versionen liegen im [Ordner versions](versions/).
 

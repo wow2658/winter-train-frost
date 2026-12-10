@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-Toque na janela e um floco de neve cresce bem ali. À medida que a geada se espalha, as luzes da estação ficam difusas e o gelo estala.
-
-**[Testar a v45](https://wow2658.github.io/winter-train-frost/?lang=pt-BR)**
-
 - [Testar as 45 versões e os 4 protótipos](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR)
 - [Diário de desenvolvimento da v2 à v46](#diário-de-desenvolvimento)
 
 ![A janela do trem em celular, dobrável, tablet e computador](previews/winter-train-v39-responsive.png)
 
-Deslize sobre o vidro para espalhar a geada. Com a janela congelada, dá para alternar entre **gelo fosco** e **gelo transparente**.
+Fiz um efeito de geada que se espalha pela janela quando você clica, toca ou desliza sobre o vidro.<br>
+Fiz duas versões, uma de **gelo fosco** e outra de **gelo transparente**.
 
-Quando a geada desacelera, os estalos cedem lugar ao som mais suave dos raminhos crescendo na borda.
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=pt-BR)
+
+Parece simples, mas ainda não consegui fazer isso com um clique só… Acabei mexendo no efeito 50 vezes.
 
 Para testar no seu computador, baixe o repositório e abra [index.html](index.html) no navegador. As versões anteriores estão na [pasta versions](versions/).
 

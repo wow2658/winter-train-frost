@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-Tap the window and a snowflake grows where you touch. As the frost spreads, the station lights blur and the ice crackles.
-
-**[Play v45](https://wow2658.github.io/winter-train-frost/?lang=en)**
-
 - [Try 45 versions and 4 prototypes](https://wow2658.github.io/winter-train-frost/play/?lang=en)
 - [Development log for v2–v46 (Korean)](README.md#개발-기록)
 
 ![The train window on a phone, a foldable, a tablet, and a PC](previews/winter-train-v39-responsive.png)
 
-Drag across the glass to grow more frost. Switch between **frosted ice** and **clear ice** while the window is frozen.
+I made a frost effect that spreads across the window when you click, tap, or drag.<br>
+I made two versions of the ice, **frosted** and **clear**.
 
-As the frost slows, the crackling fades into the quieter sound of tiny branches growing along the edge.
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=en)
+
+Looks simple, but I still couldn’t get it right in one click… I ended up revising it 50 times.
 
 To try it locally, download the repository and open [index.html](index.html) in a browser. Earlier versions are in the [versions folder](versions/).
 

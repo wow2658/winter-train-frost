@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-Toca la ventana y verás crecer un copo en ese punto. Mientras se extiende la escarcha, las luces de la estación se difuminan y el hielo cruje.
-
-**[Probar v45](https://wow2658.github.io/winter-train-frost/?lang=es)**
-
 - [Probar las 45 versiones y las 4 pruebas](https://wow2658.github.io/winter-train-frost/play/?lang=es)
 - [Registro de desarrollo de v2 a v46](#registro-de-desarrollo)
 
 ![Ventana del tren en un móvil, un plegable, una tableta y un ordenador](previews/winter-train-v39-responsive.png)
 
-Desliza sobre el cristal para que crezca más escarcha. Con la ventana congelada puedes alternar entre **hielo mate** y **hielo transparente**.
+Hice un efecto de escarcha que se extiende por la ventana al hacer clic, tocarla o deslizar el dedo sobre el cristal.<br>
+Hice dos versiones, una de **hielo mate** y otra de **hielo transparente**.
 
-Al frenarse la escarcha, el crujido da paso a un sonido más suave, el de las ramitas que crecen en el borde.
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=es)
+
+Parece sencillo, pero todavía no consigo hacerlo con un solo clic… Al final lo retoqué 50 veces.
 
 Para probarlo en tu equipo, descarga el repositorio y abre [index.html](index.html) en un navegador. Las versiones anteriores están en la [carpeta versions](versions/).
 

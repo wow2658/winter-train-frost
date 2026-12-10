@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-Touchez la vitre et un flocon pousse au point de contact. Le givre s’étend, les lumières de la gare se brouillent et la glace craque.
-
-**[Essayer la v45](https://wow2658.github.io/winter-train-frost/?lang=fr)**
-
 - [Essayer les 45 versions et les 4 prototypes](https://wow2658.github.io/winter-train-frost/play/?lang=fr)
 - [Journal de développement de la v2 à la v46](#journal-de-développement)
 
 ![La fenêtre du train sur téléphone, appareil pliable, tablette et ordinateur](previews/winter-train-v39-responsive.png)
 
-Faites glisser le doigt sur la vitre pour étendre le givre. La vitre reste gelée en passant de la **glace dépolie** à la **glace transparente**.
+J’ai créé un effet de givre qui se propage quand on clique sur la vitre, qu’on la touche ou qu’on glisse dessus.<br>
+J’en ai fait deux versions, l’une avec de la **glace dépolie**, l’autre avec de la **glace transparente**.
 
-Quand le givre ralentit, le craquement s’apaise et laisse place au son plus discret des petites branches qui poussent au bord.
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=fr)
+
+Ça a l’air simple, mais je n’arrive toujours pas à le faire en un clic… Je l’ai retouché 50 fois.
 
 Pour l’essayer en local, téléchargez le dépôt et ouvrez [index.html](index.html) dans un navigateur. Les versions précédentes sont dans le [dossier versions](versions/).
 

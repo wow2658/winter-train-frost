@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-Sentuh jendela dan keping salju tumbuh di titik itu. Saat embun beku merambat, cahaya lampu stasiun mengabur dan es terdengar berderak.
-
-**[Coba v45](https://wow2658.github.io/winter-train-frost/?lang=id)**
-
 - [Coba 45 versi dan 4 prototipe](https://wow2658.github.io/winter-train-frost/play/?lang=id)
 - [Catatan pengembangan dari v2 hingga v46](#catatan-pengembangan)
 
 ![Jendela kereta di ponsel, perangkat lipat, tablet, dan komputer](previews/winter-train-v39-responsive.png)
 
-Usap kaca agar embun beku bertambah. Saat jendela membeku, kamu bisa beralih antara **es buram** dan **es bening**.
+Saya bikin efek embun beku yang menyebar saat jendela diklik, disentuh, atau diusap.<br>
+Saya buat dua versi, **es buram** dan **es bening**.
 
-Ketika rambatan melambat, retakan es berganti menjadi suara cabang kecil yang tumbuh lebih pelan di tepi.
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=id)
+
+Kelihatannya simpel, tapi ternyata masih belum bisa beres dengan sekali klik… Sampai 50 kali saya revisi.
 
 Untuk mencobanya di komputer sendiri, unduh repositori lalu buka [index.html](index.html) di peramban. Versi sebelumnya ada di [folder versions](versions/).
 

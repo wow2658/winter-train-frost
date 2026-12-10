@@ -5,18 +5,17 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-指尖碰到车窗，冰花就从那里长出来。冰霜向外蔓延，车站的灯光渐渐变模糊，还能听见冰裂声。
-
-**[体验 v45](https://wow2658.github.io/winter-train-frost/?lang=zh-Hans)**
-
 - [体验 45 个版本和 4 个试作](https://wow2658.github.io/winter-train-frost/play/?lang=zh-Hans)
 - [v2 至 v46 的开发记录（韩语）](README.md#개발-기록)
 
 ![手机、折叠屏、平板和电脑上的列车车窗](previews/winter-train-v39-responsive.png)
 
-用手指划过车窗，冰霜也会跟着长。结冰时可以在**雾面冰**和**透明冰**之间切换。
+我做了个车窗结霜特效，点击、轻触或在玻璃上划一下，冰霜就会蔓延开来。<br>
+冰做了两种，一种是**雾面冰**，另一种是**透明冰**。
 
-冰霜扩散变慢后，冰裂声渐渐弱下来，接着能听见边缘细小冰枝生长的声音。
+[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=zh-Hans)
+
+看着挺简单，可到现在还是没法一键搞定……我前前后后改了足足 50 次。
 
 想在本地试试，可以下载仓库，再用浏览器打开 [index.html](index.html)。早期版本放在 [versions 目录](versions/) 中。
 
