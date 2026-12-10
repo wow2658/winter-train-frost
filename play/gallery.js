@@ -4,7 +4,7 @@
 const entries = archiveGroups.flatMap(group => group.entries);
 const versions = new Map(entries.map(entry => [entry.id, entry]));
 const preferred = 'v45';
-const logUrl = 'https://github.com/wow2658/winter-train-frost/blob/main/DEVLOG.md';
+const logUrl = 'https://github.com/wow2658/winter-train-frost/blob/main/README.md';
 const title = document.getElementById('version-title');
 const badge = document.getElementById('version-badge');
 const summary = document.getElementById('version-summary');
