@@ -20,6 +20,21 @@ const search = document.getElementById('version-search');
 const count = document.getElementById('version-count');
 const noResults = document.getElementById('no-results');
 let active = '';
+let language = FrostLanguage.current();
+let localizeFrame;
+const localizeGallery = FrostLanguage.localize(document);
+
+function translated(values, fallback) {
+  return values?.[FrostLanguage.languages.indexOf(language) - 1] || fallback;
+}
+
+function entryName(entry) {
+  return translated(translatedStudies[entry.id]?.name, entry.title);
+}
+
+function entrySummary(entry) {
+  return translated(translatedSummaries[entry.id] || translatedStudies[entry.id]?.summary, entry.summary);
+}
 
 function readSelection() {
   const value = new URLSearchParams(location.search).get('v')?.toLowerCase() || preferred;
@@ -28,7 +43,7 @@ function readSelection() {
 }
 
 function selectionUrl(id) {
-  return '?v=' + encodeURIComponent(id);
+  return '?' + new URLSearchParams({v: id, lang: language});
 }
 
 function highlightSelection() {
@@ -48,16 +63,18 @@ function renderList() {
   let matches = 0;
 
   for (const group of archiveGroups) {
+    const groupName = translated(translatedGroups[group.title], group.title);
     const displayed = group.entries.filter(entry => {
       if (number) return entry.id === 'v' + number;
-      return (entry.title + ' ' + entry.summary + ' ' + group.title).toLowerCase().includes(query);
+      return [entry.id, entryName(entry), entrySummary(entry), groupName, entry.title, entry.summary, group.title]
+        .join(' ').toLowerCase().includes(query);
     });
     if (!displayed.length) continue;
 
     const section = document.createElement('section');
     section.className = 'version-group';
     const heading = document.createElement('h3');
-    heading.textContent = group.title;
+    heading.textContent = groupName;
     section.append(heading);
 
     for (const entry of displayed) {
@@ -66,10 +83,10 @@ function renderList() {
       link.href = selectionUrl(entry.id);
       link.dataset.version = entry.id;
       const name = document.createElement('strong');
-      name.textContent = entry.title;
+      name.textContent = entryName(entry);
       const description = document.createElement('span');
       description.className = 'option-summary';
-      description.textContent = entry.summary;
+      description.textContent = entrySummary(entry);
       link.append(name, description);
       section.append(link);
     }
@@ -81,7 +98,23 @@ function renderList() {
   list.replaceChildren(groups);
   list.hidden = matches === 0;
   noResults.hidden = matches > 0;
-  count.textContent = matches + '개';
+  const unit = {ko: '개', en: matches === 1 ? ' result' : ' results', ja: '件', 'zh-Hans': ' 个'};
+  count.textContent = matches + unit[language];
+  highlightSelection();
+}
+
+function renderSelection(entry) {
+  const index = entries.indexOf(entry);
+  title.textContent = entryName(entry);
+  summary.textContent = entrySummary(entry);
+  badge.textContent = FrostLanguage.text('채택본', language);
+  badge.hidden = entry.id !== preferred;
+  previous.disabled = index === 0;
+  next.disabled = index === entries.length - 1;
+  defaultButton.disabled = entry.id === preferred;
+  direct.href = entry.path;
+  log.href = logUrl + '#' + entry.log;
+  frame.title = entryName(entry) + ' · ' + FrostLanguage.text('열차 창문', language);
   highlightSelection();
 }
 
@@ -89,28 +122,23 @@ function showVersion(id, updateHistory = true) {
   const entry = versions.get(id);
   if (!entry || id === active) return;
   active = id;
-  const index = entries.indexOf(entry);
   if (updateHistory) history.pushState(null, '', selectionUrl(id));
 
-  title.textContent = entry.title;
-  summary.textContent = entry.summary;
-  badge.textContent = id === preferred ? '채택본' : '';
-  badge.hidden = id !== preferred;
-  previous.disabled = index === 0;
-  next.disabled = index === entries.length - 1;
-  defaultButton.disabled = id === preferred;
-  direct.href = entry.path;
-  log.href = logUrl + '#' + entry.log;
   const replacement = frame.cloneNode(false);
-  replacement.title = entry.title + ' 겨울 열차 창문 체험';
+  localizeFrame = undefined;
   replacement.addEventListener('load', () => {
-    if (frame === replacement) frameStatus.hidden = true;
-  }, {once: true});
+    if (frame !== replacement) return;
+    frameStatus.hidden = true;
+    if (replacement.contentDocument?.body) {
+      localizeFrame = FrostLanguage.localize(replacement.contentDocument);
+      localizeFrame(language);
+    }
+  });
   replacement.src = entry.path;
   frameStatus.hidden = false;
   frame.replaceWith(replacement);
   frame = replacement;
-  highlightSelection();
+  renderSelection(entry);
 }
 
 previous.addEventListener('click', () => {
@@ -132,6 +160,16 @@ list.addEventListener('click', event => {
   }
 });
 search.addEventListener('input', renderList);
-window.addEventListener('popstate', () => showVersion(readSelection(), false));
-renderList();
-showVersion(readSelection(), false);
+FrostLanguage.menu(document.getElementById('language-select'), selected => {
+  language = selected;
+  localizeGallery(language);
+  document.querySelector('.home-link').href = '../?lang=' + encodeURIComponent(language);
+  renderList();
+  const id = readSelection();
+  if (id === active) {
+    renderSelection(versions.get(id));
+    localizeFrame?.(language);
+  } else {
+    showVersion(id, false);
+  }
+});
