@@ -23,6 +23,25 @@ let active = '';
 let language = FrostLanguage.current();
 let localizeFrame;
 const localizeGallery = FrostLanguage.localize(document);
+const embeddedDockLayout = `
+  @media (max-width: 360px) {
+    .bottom-dock:has(> #btnGear[aria-haspopup]) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bottom-dock > #btnGear[aria-haspopup] { grid-column: 1 / -1; }
+    .bottom-dock .action-row > .btn:not(.btn-gear) {
+      flex-basis: 0;
+      min-width: 0;
+      padding-inline: 4px;
+    }
+    .bottom-dock .btn {
+      white-space: normal;
+      word-break: keep-all;
+      overflow-wrap: normal;
+      text-wrap: balance;
+    }
+  }
+`;
 
 function translated(values, fallback) {
   return values?.[FrostLanguage.languages.indexOf(language) - 1] || fallback;
@@ -129,8 +148,12 @@ function showVersion(id, updateHistory = true) {
   replacement.addEventListener('load', () => {
     if (frame !== replacement) return;
     frameStatus.hidden = true;
-    if (replacement.contentDocument?.body) {
-      localizeFrame = FrostLanguage.localize(replacement.contentDocument);
+    const frameDocument = replacement.contentDocument;
+    if (frameDocument?.body) {
+      const layout = frameDocument.createElement('style');
+      layout.textContent = embeddedDockLayout;
+      frameDocument.head.append(layout);
+      localizeFrame = FrostLanguage.localize(frameDocument);
       localizeFrame(language);
     }
   });

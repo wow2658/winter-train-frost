@@ -294,7 +294,17 @@
     #errorMsg { color: var(--muted); margin: 0 0 18px; overflow-wrap: anywhere; }
 
     .dock-tools { display: flex; min-width: 0; gap: 7px; }
-    .dock-tools .btn { flex: 1; }
+    .dock-tools .btn { flex: 1 1 auto; }
+    .bottom-dock .btn {
+      overflow-wrap: normal;
+      word-break: keep-all;
+      text-wrap: balance;
+    }
+    @media (max-width: 560px) {
+      .bottom-dock { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .dock-tools { grid-column: 1 / -1; }
+      .bottom-dock .btn { min-height: 44px; }
+    }
     .btn-versions {
       display: grid;
       grid-template-columns: minmax(0, 1fr);

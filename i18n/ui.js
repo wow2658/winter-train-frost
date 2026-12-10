@@ -168,7 +168,7 @@ const uiTranslations = {
   ],
   "전체 얼리기": [
     "Freeze all",
-    "すべて凍らせる",
+    "すべて凍結",
     "全部冻结",
     "Congelar todo",
     "Congelar tudo",
@@ -190,7 +190,7 @@ const uiTranslations = {
   ],
   "❄️ 전체 얼리기": [
     "❄️ Freeze all",
-    "❄️ すべて凍らせる",
+    "❄️ すべて凍結",
     "❄️ 全部冻结",
     "❄️ Congelar todo",
     "❄️ Congelar tudo",
@@ -585,15 +585,15 @@ const uiTranslations = {
     "Ngôn ngữ"
   ],
   "버전 체험": [
-    "Try the versions",
+    "Try versions",
     "バージョン体験",
-    "体验各版本",
-    "Probar versiones",
-    "Testar versões",
-    "Essayer les versions",
-    "Versionen ausprobieren",
-    "Coba versi",
-    "Thử các phiên bản"
+    "版本体验",
+    "Versiones",
+    "Versões",
+    "Versions",
+    "Versionen",
+    "Versi",
+    "Phiên bản"
   ],
   "버전 체험 · 겨울 열차 창문": [
     "Try the versions · Winter Train Window",
