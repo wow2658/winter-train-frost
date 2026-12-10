@@ -5,19 +5,20 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-- [Coba 45 versi dan 4 prototipe](https://wow2658.github.io/winter-train-frost/play/?lang=id)
-- [Catatan pengembangan dari v2 hingga v46](#catatan-pengembangan)
+- [Coba 49 variasi](https://wow2658.github.io/winter-train-frost/play/?lang=id)
+- [Catatan pengembangan](#catatan-pengembangan)
 
 ![Jendela kereta di ponsel, perangkat lipat, tablet, dan komputer](previews/winter-train-v39-responsive.png)
 
-Saya bikin efek embun beku yang menyebar saat jendela diklik, disentuh, atau diusap.<br>
+Saya bikin efek embun beku yang menyebar saat jendela diklik, disentuh, atau diusap.
+
 Saya buat dua versi, **es buram** dan **es bening**.
 
-[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=id)
+**[Coba v45](https://wow2658.github.io/winter-train-frost/?lang=id)**
 
 Kelihatannya simpel, tapi ternyata masih belum bisa beres dengan sekali klik… Sampai 50 kali saya revisi.
 
-Untuk mencobanya di komputer sendiri, unduh repositori lalu buka [index.html](index.html) di peramban. Versi sebelumnya ada di [folder versions](versions/).
+Untuk mencobanya di komputer sendiri, unduh repositori lalu buka [index.html](index.html) di peramban. Versi sebelumnya ada di folder [versions](versions/).
 
 ## Catatan pengembangan
 
@@ -33,7 +34,7 @@ Jendela lengkung pertama dengan efek embun beku, mulai dibuat di kereta bawah ta
 
 **[Coba v2](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v2)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v2)
+[Catatan (bahasa Korea)](README.md#v2)
 
 #### v3
 
@@ -43,7 +44,7 @@ Embun beku tidak lagi hilang jika disentuh saat mencair. Cabang tumbuh dari titi
 
 **[Coba v3](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v3)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v3)
+[Catatan (bahasa Korea)](README.md#v3)
 
 #### v4
 
@@ -53,7 +54,7 @@ Es merambat dari bingkai ke dalam hingga bagian tengah yang jernih tertutup.
 
 **[Coba v4](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v4)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v4)
+[Catatan (bahasa Korea)](README.md#v4)
 
 #### v5
 
@@ -63,7 +64,7 @@ Tekstur es dari jarak dekat tetap memperlihatkan bulan dan cahaya hangat di bali
 
 **[Coba v5](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v5)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v5)
+[Catatan (bahasa Korea)](README.md#v5)
 
 #### v6
 
@@ -73,7 +74,7 @@ Tiga lapisan memisahkan cabang yang tumbuh, lapisan tipis, dan es tebal.
 
 **[Coba v6](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v6)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v6)
+[Catatan (bahasa Korea)](README.md#v6)
 
 ##### Uji coba antara v6 dan v7
 
@@ -85,7 +86,7 @@ Cabang dan lapisan tipis mulai bersama. Es tebal menutupi cabang samping yang be
 
 **[Coba Uji lapisan](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=layer-study)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#3층-시안)
+[Catatan (bahasa Korea)](README.md#3층-시안)
 
 ###### Uji kecepatan dan detail
 
@@ -95,7 +96,7 @@ Embun beku merambat lebih cepat, dengan sebagian kristal miring dan detail dekat
 
 **[Coba Uji kecepatan dan detail](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=mid-study)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#속도디테일-중간-시안)
+[Catatan (bahasa Korea)](README.md#속도디테일-중간-시안)
 
 ###### Uji batas rambatan es
 
@@ -105,7 +106,7 @@ Laju rambatan berbeda menurut arah. Lapisan tipis muncul di pangkal saat cabang 
 
 **[Coba Uji batas rambatan es](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=front-study)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#결빙-전선-시안)
+[Catatan (bahasa Korea)](README.md#결빙-전선-시안)
 
 ###### Uji pertumbuhan serentak
 
@@ -115,7 +116,7 @@ Cabang dan lapisan tipis digambar pada bingkai yang sama.
 
 **[Coba Uji pertumbuhan serentak](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=sync-study)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#동시-시작-시안)
+[Catatan (bahasa Korea)](README.md#동시-시작-시안)
 
 #### v7
 
@@ -125,7 +126,7 @@ Lapisan es mengisi celah. Setiap sentuhan membuat bentuk berbeda, dan stasiun pe
 
 **[Coba v7](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v7)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v7)
+[Catatan (bahasa Korea)](README.md#v7)
 
 ### v8–v16 · Jendela kereta dan rambatan yang menyatu
 
@@ -137,7 +138,7 @@ Cabang awal memanjang dan lapisan tipis awal menutupi area yang lebih luas.
 
 **[Coba v8](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v8)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v8)
+[Catatan (bahasa Korea)](README.md#v8)
 
 #### v9
 
@@ -147,7 +148,7 @@ Lapisan yang tampak kotak diganti kurva yang berbeda di sela cabang.
 
 **[Coba v9](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v9)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v9)
+[Catatan (bahasa Korea)](README.md#v9)
 
 #### v10
 
@@ -157,7 +158,7 @@ Cahaya menyapu sela cabang sekali dan meninggalkan lapisan es tipis.
 
 **[Coba v10](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v10)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v10)
+[Catatan (bahasa Korea)](README.md#v10)
 
 #### v11
 
@@ -167,7 +168,7 @@ Kilau dipisahkan dari lapisan es agar bisa padam lebih dulu.
 
 **[Coba v11](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v11)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v11)
+[Catatan (bahasa Korea)](README.md#v11)
 
 #### v12
 
@@ -177,7 +178,7 @@ Kilau diselaraskan. Pengamatan dua detik menunjukkan cabang baru muncul terlamba
 
 **[Coba v12](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v12)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v12)
+[Catatan (bahasa Korea)](README.md#v12)
 
 #### v13
 
@@ -187,7 +188,7 @@ Tunas terjadwal di petak sekitar dihapus. Sentuhan pertama menentukan rambatan.
 
 **[Coba v13](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v13)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v13)
+[Catatan (bahasa Korea)](README.md#v13)
 
 #### v14
 
@@ -197,7 +198,7 @@ Dua awal yang tampak terpisah menyatu menjadi satu rambatan es.
 
 **[Coba v14](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v14)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v14)
+[Catatan (bahasa Korea)](README.md#v14)
 
 #### v15
 
@@ -207,7 +208,7 @@ Beberapa ujung pendek dan tajam menonjol dari tepi es yang bulat.
 
 **[Coba v15](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v15)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v15)
+[Catatan (bahasa Korea)](README.md#v15)
 
 #### v16
 
@@ -217,7 +218,7 @@ Ujung yang lebih panjang dan terang serta lebih sedikit tunas jauh dicoba. Setel
 
 **[Coba v16](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v16)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v16)
+[Catatan (bahasa Korea)](README.md#v16)
 
 ### v17–v25 · Permukaan es, pencairan, dan cabang yang terhubung
 
@@ -229,7 +230,7 @@ Bentuk v15 kembali dan es lama mendapat tekstur kering serta kasar.
 
 **[Coba v17](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v17)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v17)
+[Catatan (bahasa Korea)](README.md#v17)
 
 #### v18
 
@@ -239,7 +240,7 @@ Tepi tetap bening dan bagian dalam menjadi kasar, tetapi cahaya stasiun masih ta
 
 **[Coba v18](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v18)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v18)
+[Catatan (bahasa Korea)](README.md#v18)
 
 #### v19
 
@@ -249,7 +250,7 @@ Pencairan tidak terlalu terlihat seperti gerakan mundur, tetapi es masih tampak 
 
 **[Coba v19](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v19)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v19)
+[Catatan (bahasa Korea)](README.md#v19)
 
 #### v20
 
@@ -259,7 +260,7 @@ Pencairan mulai di beberapa titik dan lapisan tipis kedua terlihat lebih lama.
 
 **[Coba v20](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v20)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v20)
+[Catatan (bahasa Korea)](README.md#v20)
 
 #### v21
 
@@ -269,7 +270,7 @@ Area pencairan dan kontur dibuat lebih beragam supaya pola diagonal tidak berula
 
 **[Coba v21](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v21)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v21)
+[Catatan (bahasa Korea)](README.md#v21)
 
 #### v22
 
@@ -279,7 +280,7 @@ Tekstur RGB menggabungkan lempeng bersudut dan kepadatan embun beku agar permuka
 
 **[Coba v22](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v22)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v22)
+[Catatan (bahasa Korea)](README.md#v22)
 
 #### v23
 
@@ -289,7 +290,7 @@ Kristal tumbuh terpisah dan hasilnya tampak seperti butiran kecil.
 
 **[Coba v23](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v23)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v23)
+[Catatan (bahasa Korea)](README.md#v23)
 
 #### v24
 
@@ -299,7 +300,7 @@ Embun beku tumbuh dari ujung dan ruas cabang yang sudah ada.
 
 **[Coba v24](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v24)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v24)
+[Catatan (bahasa Korea)](README.md#v24)
 
 #### v25
 
@@ -309,7 +310,7 @@ Waktu kedatangan lapisan menjaga ujung cabang tetap dekat dengan tepi es.
 
 **[Coba v25](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v25)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v25)
+[Catatan (bahasa Korea)](README.md#v25)
 
 ### v26–v33 · Respons sentuhan dan tampilan es
 
@@ -321,7 +322,7 @@ Sakelar membandingkan pembekuan sebagian dengan rambatan berkelanjutan.
 
 **[Coba v26](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v26)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v26)
+[Catatan (bahasa Korea)](README.md#v26)
 
 #### v27
 
@@ -331,7 +332,7 @@ Bercak mendadak saat menyentuh titik berdekatan diperbaiki. Es menyebar lebar la
 
 **[Coba v27](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v27)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v27)
+[Catatan (bahasa Korea)](README.md#v27)
 
 #### v28
 
@@ -341,7 +342,7 @@ Stasiun dan pepohonan terlihat lebih jelas. Cabang baru putih lalu memudar.
 
 **[Coba v28](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v28)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v28)
+[Catatan (bahasa Korea)](README.md#v28)
 
 #### v29
 
@@ -351,7 +352,7 @@ Kilatan terpisah menyatu menjadi satu batas tak beraturan. Embun beku ditambah d
 
 **[Coba v29](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v29)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v29)
+[Catatan (bahasa Korea)](README.md#v29)
 
 #### v30
 
@@ -361,7 +362,7 @@ Es tebal menyebarkan lebih banyak cahaya dan mengubah pemandangan di balik kaca.
 
 **[Coba v30](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v30)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v30)
+[Catatan (bahasa Korea)](README.md#v30)
 
 #### v31
 
@@ -371,7 +372,7 @@ Cahaya tetap lembut dan bintik terang diganti gurat es tipis yang menyambung.
 
 **[Coba v31](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v31)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v31)
+[Catatan (bahasa Korea)](README.md#v31)
 
 #### v32
 
@@ -381,7 +382,7 @@ Batas rambatan berkilau biru. Tekstur v22 mengeras tak lama setelah dilewati.
 
 **[Coba v32](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v32)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v32)
+[Catatan (bahasa Korea)](README.md#v32)
 
 #### v33
 
@@ -391,7 +392,7 @@ Kristal mengeras di sepanjang cabang dan menyisakan jarum halus serta takik keci
 
 **[Coba v33](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v33)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v33)
+[Catatan (bahasa Korea)](README.md#v33)
 
 ### v34–v40 · Keping salju dan tata letak responsif
 
@@ -403,7 +404,7 @@ Kristal lebih terlihat saat mengeras, dan keping salju pertama mendapat lebih ba
 
 **[Coba v34](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v34)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v34)
+[Catatan (bahasa Korea)](README.md#v34)
 
 #### v35
 
@@ -413,7 +414,7 @@ Keping salju pertama tetap cerah lebih lama lalu memudar perlahan.
 
 **[Coba v35](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v35)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v35)
+[Catatan (bahasa Korea)](README.md#v35)
 
 #### v36
 
@@ -423,7 +424,7 @@ Keping salju pertama tumbuh dari ruas ke ruas dan meninggalkan jejak tipis setel
 
 **[Coba v36](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v36)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v36)
+[Catatan (bahasa Korea)](README.md#v36)
 
 #### v37
 
@@ -433,7 +434,7 @@ Tekstur asli dalam ukuran penuh memperlihatkan lempeng es dan tepinya.
 
 **[Coba v37](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v37)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v37)
+[Catatan (bahasa Korea)](README.md#v37)
 
 #### v38
 
@@ -443,7 +444,7 @@ Es buram dan bening dapat ditukar pada jendela beku yang sama.
 
 **[Coba v38](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v38)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v38)
+[Catatan (bahasa Korea)](README.md#v38)
 
 #### v39
 
@@ -453,7 +454,7 @@ Kontrol menyesuaikan ponsel, perangkat lipat, tablet, dan komputer. Es tetap ada
 
 **[Coba v39](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v39)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v39)
+[Catatan (bahasa Korea)](README.md#v39)
 
 #### v40
 
@@ -463,7 +464,7 @@ Saat rambatan es melambat, cabang embun beku pendek tumbuh di tepi.
 
 **[Coba v40](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v40)**
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v40)
+[Catatan (bahasa Korea)](README.md#v40)
 
 ### v41–v46 · Suara retakan es
 
@@ -476,7 +477,7 @@ Tepi mendapat cabang yang lebih halus. Ditambahkan suara sentuhan, pertumbuhan, 
 **[Coba v41](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v41)**\
 [Pertumbuhan di tepi dengan suara](previews/winter-train-v41-edge-with-sound.mp4)
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v41)
+[Catatan (bahasa Korea)](README.md#v41)
 
 #### v42
 
@@ -487,7 +488,7 @@ Pertumbuhan di tepi memakai suara retakan es dari trek 09.
 **[Coba v42](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v42)**\
 [Cuplikan suara asli](previews/winter-train-v42-ice-track09-preview.wav)
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v42)
+[Catatan (bahasa Korea)](README.md#v42)
 
 #### v43
 
@@ -498,7 +499,7 @@ Keping salju pertama dan tepi yang tumbuh belakangan masing-masing memakai enam 
 **[Coba v43](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v43)**\
 [Retakan awal dan retakan di tepi](previews/winter-train-v43-ice-variations.wav)
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v43)
+[Catatan (bahasa Korea)](README.md#v43)
 
 #### v44
 
@@ -507,9 +508,9 @@ Keping salju pertama dan tepi yang tumbuh belakangan masing-masing memakai enam 
 Suara sentuhan beruntun tidak terlalu bertumpuk. Hening saat es tumbuh membuatnya terdengar seperti langkah kaki.
 
 **[Coba v44](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v44)**\
-[Satu sentuhan dan sentuhan beruntun](previews/winter-train-v44-ice-rapid-clicks.wav)
+[Sentuhan tunggal dan beruntun](previews/winter-train-v44-ice-rapid-clicks.wav)
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v44)
+[Catatan (bahasa Korea)](README.md#v44)
 
 #### v45
 
@@ -518,9 +519,9 @@ Suara sentuhan beruntun tidak terlalu bertumpuk. Hening saat es tumbuh membuatny
 **Versi terpilih.** Suara retakan mengiringi rambatan embun beku, lalu berganti menjadi suara tepi yang lebih pelan.
 
 **[Coba v45](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v45)**\
-[Suara lengkap setelah satu sentuhan](previews/winter-train-v45-freezing-growth.wav)
+[Suara setelah satu sentuhan](previews/winter-train-v45-freezing-growth.wav)
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v45)
+[Catatan (bahasa Korea)](README.md#v45)
 
 #### v46
 
@@ -529,9 +530,9 @@ Suara sentuhan beruntun tidak terlalu bertumpuk. Hening saat es tumbuh membuatny
 Retakan tak beraturan makin jarang saat pertumbuhan melambat. Setelah dibandingkan, v45 tetap dipilih.
 
 **[Coba v46](https://wow2658.github.io/winter-train-frost/play/?lang=id&v=v46)**\
-[Perbandingan audio · v46 mulai pada detik 8,6](previews/winter-train-v45-v46-audio-comparison.wav)
+[Bandingkan audio · v46 di 8,6 dtk](previews/winter-train-v45-v46-audio-comparison.wav)
 
-[Baca catatan pengembangan berbahasa Korea](README.md#v46)
+[Catatan (bahasa Korea)](README.md#v46)
 
 ## Lisensi
 
@@ -539,5 +540,8 @@ Kode proyek tersedia dengan [Lisensi MIT](LICENSE). Sumber dan ketentuan penggun
 
 ## Atribusi
 
-- Suara es memakai cuplikan dari trek 09 ALL SOUND EFFECT yang sudah disunting. [Video pembuat](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [Folder unduhan asli](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
-- Latar stasiun dan tekstur es dibuat selama pengembangan. [Latar dan tekstur](assets/)
+- Suara es memakai cuplikan dari trek 09 ALL SOUND EFFECT yang sudah disunting.\
+  [Video pembuat](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s)\
+  [Folder unduhan asli](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
+- Latar stasiun dan tekstur es dibuat selama pengembangan.\
+  [Latar dan tekstur](assets/)

@@ -5,19 +5,20 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-- [Testar as 45 versões e os 4 protótipos](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR)
-- [Diário de desenvolvimento da v2 à v46](#diário-de-desenvolvimento)
+- [Testar as 49 variantes](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR)
+- [Diário de desenvolvimento](#diário-de-desenvolvimento)
 
 ![A janela do trem em celular, dobrável, tablet e computador](previews/winter-train-v39-responsive.png)
 
-Fiz um efeito de geada que se espalha pela janela quando você clica, toca ou desliza sobre o vidro.<br>
+Fiz um efeito de geada que se espalha pela janela quando você clica, toca ou desliza sobre o vidro.
+
 Fiz duas versões, uma de **gelo fosco** e outra de **gelo transparente**.
 
-[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=pt-BR)
+**[Testar a v45](https://wow2658.github.io/winter-train-frost/?lang=pt-BR)**
 
 Parece simples, mas ainda não consegui fazer isso com um clique só… Acabei mexendo no efeito 50 vezes.
 
-Para testar no seu computador, baixe o repositório e abra [index.html](index.html) no navegador. As versões anteriores estão na [pasta versions](versions/).
+Para testar no seu computador, baixe o repositório e abra [index.html](index.html) no navegador. As versões anteriores estão na pasta [versions](versions/).
 
 ## Diário de desenvolvimento
 
@@ -33,7 +34,7 @@ A primeira janela arqueada com geada, iniciada no metrô.
 
 **[Testar v2](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v2)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v2)
+[Notas em coreano](README.md#v2)
 
 #### v3
 
@@ -43,7 +44,7 @@ A geada não some mais ao tocar durante o degelo. Os ramos crescem a partir do t
 
 **[Testar v3](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v3)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v3)
+[Notas em coreano](README.md#v3)
 
 #### v4
 
@@ -53,7 +54,7 @@ O gelo avança da moldura para dentro e fecha a área clara no centro.
 
 **[Testar v4](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v4)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v4)
+[Notas em coreano](README.md#v4)
 
 #### v5
 
@@ -63,7 +64,7 @@ A textura de gelo em close deixa a lua e a luz quente visíveis mesmo atrás do 
 
 **[Testar v5](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v5)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v5)
+[Notas em coreano](README.md#v5)
 
 #### v6
 
@@ -73,7 +74,7 @@ Três camadas separam os ramos em crescimento, a película fina e o gelo espesso
 
 **[Testar v6](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v6)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v6)
+[Notas em coreano](README.md#v6)
 
 ##### Testes entre v6 e v7
 
@@ -85,7 +86,7 @@ Os ramos e a película fina começam juntos. O gelo espesso cobre os grandes ram
 
 **[Testar Teste de camadas](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=layer-study)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#3층-시안)
+[Notas em coreano](README.md#3층-시안)
 
 ###### Teste de velocidade e detalhe
 
@@ -93,9 +94,9 @@ Os ramos e a película fina começam juntos. O gelo espesso cobre os grandes ram
 
 A geada se espalha mais rápido e recupera parte dos cristais diagonais e dos detalhes perto das luzes.
 
-**[Testar Teste de velocidade e detalhe](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=mid-study)**
+**[Testar ritmo e detalhe](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=mid-study)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#속도디테일-중간-시안)
+[Notas em coreano](README.md#속도디테일-중간-시안)
 
 ###### Teste da frente de congelamento
 
@@ -103,9 +104,9 @@ A geada se espalha mais rápido e recupera parte dos cristais diagonais e dos de
 
 A velocidade varia conforme a direção. A película fina surge na raiz quando os ramos começam a crescer.
 
-**[Testar Teste da frente de congelamento](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=front-study)**
+**[Testar a frente de gelo](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=front-study)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#결빙-전선-시안)
+[Notas em coreano](README.md#결빙-전선-시안)
 
 ###### Teste de crescimento simultâneo
 
@@ -113,9 +114,9 @@ A velocidade varia conforme a direção. A película fina surge na raiz quando o
 
 Os ramos e a película fina aparecem no mesmo quadro.
 
-**[Testar Teste de crescimento simultâneo](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=sync-study)**
+**[Testar o início simultâneo](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=sync-study)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#동시-시작-시안)
+[Notas em coreano](README.md#동시-시작-시안)
 
 #### v7
 
@@ -125,7 +126,7 @@ Uma película preenche os espaços. Cada toque cria um formato diferente e surge
 
 **[Testar v7](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v7)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v7)
+[Notas em coreano](README.md#v7)
 
 ### v8–v16 · A janela do trem e uma frente contínua
 
@@ -137,7 +138,7 @@ Os primeiros ramos ficam mais longos e a película inicial cobre uma área maior
 
 **[Testar v8](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v8)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v8)
+[Notas em coreano](README.md#v8)
 
 #### v9
 
@@ -147,7 +148,7 @@ A película perde o formato quadrado e ganha curvas diferentes entre os ramos.
 
 **[Testar v9](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v9)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v9)
+[Notas em coreano](README.md#v9)
 
 #### v10
 
@@ -157,7 +158,7 @@ A luz passa uma vez entre os ramos e deixa uma película fina para trás.
 
 **[Testar v10](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v10)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v10)
+[Notas em coreano](README.md#v10)
 
 #### v11
 
@@ -167,7 +168,7 @@ O brilho fica separado da película para apagar primeiro.
 
 **[Testar v11](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v11)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v11)
+[Notas em coreano](README.md#v11)
 
 #### v12
 
@@ -177,7 +178,7 @@ O brilho é sincronizado. A análise de dois segundos mostra ramos surgindo com 
 
 **[Testar v12](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v12)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v12)
+[Notas em coreano](README.md#v12)
 
 #### v13
 
@@ -187,7 +188,7 @@ Os brotos agendados nas células vizinhas são removidos. O primeiro toque deter
 
 **[Testar v13](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v13)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v13)
+[Notas em coreano](README.md#v13)
 
 #### v14
 
@@ -197,7 +198,7 @@ Os dois inícios aparentes viram uma frente contínua de gelo.
 
 **[Testar v14](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v14)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v14)
+[Notas em coreano](README.md#v14)
 
 #### v15
 
@@ -207,7 +208,7 @@ Algumas pontas curtas e agudas saem da borda arredondada.
 
 **[Testar v15](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v15)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v15)
+[Notas em coreano](README.md#v15)
 
 #### v16
 
@@ -217,7 +218,7 @@ Pontas mais longas e brilhantes e menos brotos distantes entram no teste. A comp
 
 **[Testar v16](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v16)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v16)
+[Notas em coreano](README.md#v16)
 
 ### v17–v25 · Superfície do gelo, degelo e ramos ligados
 
@@ -229,7 +230,7 @@ O formato da v15 volta e o gelo mais antigo ganha uma textura seca e áspera.
 
 **[Testar v17](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v17)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v17)
+[Notas em coreano](README.md#v17)
 
 #### v18
 
@@ -239,7 +240,7 @@ A borda fica clara e o interior fica áspero, deixando passar a luz da estação
 
 **[Testar v18](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v18)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v18)
+[Notas em coreano](README.md#v18)
 
 #### v19
 
@@ -249,7 +250,7 @@ O degelo perde o aspecto de vídeo invertido, mas o gelo ainda parece sumir de u
 
 **[Testar v19](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v19)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v19)
+[Notas em coreano](README.md#v19)
 
 #### v20
 
@@ -259,7 +260,7 @@ O degelo começa em vários pontos e a segunda camada fina fica visível por mai
 
 **[Testar v20](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v20)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v20)
+[Notas em coreano](README.md#v20)
 
 #### v21
 
@@ -269,7 +270,7 @@ As áreas de degelo e o contorno variam para quebrar as diagonais repetidas.
 
 **[Testar v21](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v21)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v21)
+[Notas em coreano](README.md#v21)
 
 #### v22
 
@@ -279,7 +280,7 @@ Uma textura RGB combina placas angulosas e densidade de geada para variar a supe
 
 **[Testar v22](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v22)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v22)
+[Notas em coreano](README.md#v22)
 
 #### v23
 
@@ -289,7 +290,7 @@ Cristais crescem separados e acabam parecendo grãos.
 
 **[Testar v23](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v23)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v23)
+[Notas em coreano](README.md#v23)
 
 #### v24
 
@@ -299,7 +300,7 @@ A geada passa a crescer nas pontas e junções dos ramos já formados.
 
 **[Testar v24](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v24)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v24)
+[Notas em coreano](README.md#v24)
 
 #### v25
 
@@ -309,7 +310,7 @@ O tempo de chegada da película mantém as pontas próximas da borda do gelo.
 
 **[Testar v25](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v25)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v25)
+[Notas em coreano](README.md#v25)
 
 ### v26–v33 · Resposta ao toque e acabamentos do gelo
 
@@ -321,7 +322,7 @@ Um seletor permite comparar o congelamento parcial com a propagação contínua.
 
 **[Testar v26](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v26)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v26)
+[Notas em coreano](README.md#v26)
 
 #### v27
 
@@ -331,7 +332,7 @@ As manchas que apareciam de repente com toques próximos são corrigidas. O gelo
 
 **[Testar v27](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v27)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v27)
+[Notas em coreano](README.md#v27)
 
 #### v28
 
@@ -341,7 +342,7 @@ A estação e as árvores ficam mais nítidas. Os ramos novos são brancos e aos
 
 **[Testar v28](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v28)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v28)
+[Notas em coreano](README.md#v28)
 
 #### v29
 
@@ -351,7 +352,7 @@ Os clarões soltos formam uma só frente irregular. Perto das luzes, a geada gan
 
 **[Testar v29](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v29)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v29)
+[Notas em coreano](README.md#v29)
 
 #### v30
 
@@ -361,7 +362,7 @@ O gelo espesso espalha mais a luz e muda a paisagem vista pelo vidro.
 
 **[Testar v30](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v30)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v30)
+[Notas em coreano](README.md#v30)
 
 #### v31
 
@@ -371,7 +372,7 @@ A luz continua suave e os pontos brilhantes viram veios finos e contínuos.
 
 **[Testar v31](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v31)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v31)
+[Notas em coreano](README.md#v31)
 
 #### v32
 
@@ -381,7 +382,7 @@ A frente brilha em azul. A textura da v22 se firma pouco depois que ela passa.
 
 **[Testar v32](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v32)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v32)
+[Notas em coreano](README.md#v32)
 
 #### v33
 
@@ -391,7 +392,7 @@ Os cristais se firmam sobre os ramos e deixam agulhas finas e pequenos entalhes 
 
 **[Testar v33](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v33)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v33)
+[Notas em coreano](README.md#v33)
 
 ### v34–v40 · Flocos de neve e telas responsivas
 
@@ -403,7 +404,7 @@ Os cristais ficam mais visíveis ao se firmar e o primeiro floco ganha mais rami
 
 **[Testar v34](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v34)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v34)
+[Notas em coreano](README.md#v34)
 
 #### v35
 
@@ -413,7 +414,7 @@ O primeiro floco fica brilhante por mais tempo e vai perdendo o brilho devagar.
 
 **[Testar v35](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v35)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v35)
+[Notas em coreano](README.md#v35)
 
 #### v36
 
@@ -423,7 +424,7 @@ O primeiro floco cresce de junção em junção e deixa uma marca sutil depois q
 
 **[Testar v36](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v36)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v36)
+[Notas em coreano](README.md#v36)
 
 #### v37
 
@@ -433,7 +434,7 @@ A textura original em tamanho completo revela as placas de gelo e suas bordas.
 
 **[Testar v37](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v37)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v37)
+[Notas em coreano](README.md#v37)
 
 #### v38
 
@@ -443,7 +444,7 @@ Dá para alternar entre gelo fosco e transparente na mesma janela congelada.
 
 **[Testar v38](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v38)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v38)
+[Notas em coreano](README.md#v38)
 
 #### v39
 
@@ -453,7 +454,7 @@ Os controles se adaptam a celulares, dobráveis, tablets e computadores. Girar a
 
 **[Testar v39](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v39)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v39)
+[Notas em coreano](README.md#v39)
 
 #### v40
 
@@ -463,7 +464,7 @@ Quando o gelo desacelera, ramos curtos de geada crescem na borda.
 
 **[Testar v40](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v40)**
 
-[Ler as notas de desenvolvimento em coreano](README.md#v40)
+[Notas em coreano](README.md#v40)
 
 ### v41–v46 · Estalos do gelo
 
@@ -476,7 +477,7 @@ A borda ganha ramificações finas. Entram sons de toque, crescimento, congelame
 **[Testar v41](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v41)**\
 [Crescimento da borda com som](previews/winter-train-v41-edge-with-sound.mp4)
 
-[Ler as notas de desenvolvimento em coreano](README.md#v41)
+[Notas em coreano](README.md#v41)
 
 #### v42
 
@@ -487,7 +488,7 @@ O crescimento na borda usa o estalo de gelo da faixa 09.
 **[Testar v42](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v42)**\
 [Trecho do som original](previews/winter-train-v42-ice-track09-preview.wav)
 
-[Ler as notas de desenvolvimento em coreano](README.md#v42)
+[Notas em coreano](README.md#v42)
 
 #### v43
 
@@ -498,7 +499,7 @@ O primeiro floco e a borda tardia usam seis trechos diferentes da mesma gravaç�
 **[Testar v43](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v43)**\
 [Estalos do início e da borda](previews/winter-train-v43-ice-variations.wav)
 
-[Ler as notas de desenvolvimento em coreano](README.md#v43)
+[Notas em coreano](README.md#v43)
 
 #### v44
 
@@ -509,7 +510,7 @@ Toques seguidos se sobrepõem menos. O silêncio durante o crescimento faz o toq
 **[Testar v44](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v44)**\
 [Toques isolados e seguidos](previews/winter-train-v44-ice-rapid-clicks.wav)
 
-[Ler as notas de desenvolvimento em coreano](README.md#v44)
+[Notas em coreano](README.md#v44)
 
 #### v45
 
@@ -520,7 +521,7 @@ Toques seguidos se sobrepõem menos. O silêncio durante o crescimento faz o toq
 **[Testar v45](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v45)**\
 [Som completo depois de um toque](previews/winter-train-v45-freezing-growth.wav)
 
-[Ler as notas de desenvolvimento em coreano](README.md#v45)
+[Notas em coreano](README.md#v45)
 
 #### v46
 
@@ -529,15 +530,18 @@ Toques seguidos se sobrepõem menos. O silêncio durante o crescimento faz o toq
 Estalos irregulares ficam mais espaçados à medida que o gelo desacelera. Depois da comparação, a v45 é mantida.
 
 **[Testar v46](https://wow2658.github.io/winter-train-frost/play/?lang=pt-BR&v=v46)**\
-[Comparação de áudio · a v46 começa em 8,6 s](previews/winter-train-v45-v46-audio-comparison.wav)
+[Áudio · v46 a partir de 8,6 s](previews/winter-train-v45-v46-audio-comparison.wav)
 
-[Ler as notas de desenvolvimento em coreano](README.md#v46)
+[Notas em coreano](README.md#v46)
 
 ## Licença
 
-O código é publicado sob a [licença MIT](LICENSE). O [aviso de créditos e uso](NOTICE.md) traz as fontes e condições de uso das imagens e dos sons incluídos nos arquivos HTML.
+O código é publicado sob a licença [MIT](LICENSE). O [aviso de créditos e uso](NOTICE.md) traz as fontes e condições de uso das imagens e dos sons incluídos nos arquivos HTML.
 
 ## Créditos
 
-- Os estalos usam trechos editados da faixa 09 de ALL SOUND EFFECT. [Vídeo do autor](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [Pasta original de download](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
-- O fundo da estação e as texturas de gelo foram criados durante o desenvolvimento. [Fundo e texturas](assets/)
+- Os estalos usam trechos editados da faixa 09 de ALL SOUND EFFECT.\
+  [Vídeo do autor](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s)\
+  [Pasta original de download](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
+- O fundo da estação e as texturas de gelo foram criados durante o desenvolvimento.\
+  [Fundo e texturas](assets/)

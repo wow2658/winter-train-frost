@@ -5,19 +5,20 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-- [Thử 45 phiên bản và 4 mẫu thử](https://wow2658.github.io/winter-train-frost/play/?lang=vi)
-- [Nhật ký phát triển từ v2 đến v46](#nhật-ký-phát-triển)
+- [Thử 49 phiên bản](https://wow2658.github.io/winter-train-frost/play/?lang=vi)
+- [Nhật ký phát triển](#nhật-ký-phát-triển)
 
 ![Cửa sổ tàu trên điện thoại, thiết bị gập, máy tính bảng và máy tính](previews/winter-train-v39-responsive.png)
 
-Mình làm một hiệu ứng sương giá lan trên cửa sổ khi bạn nhấp, chạm hoặc vuốt qua mặt kính.<br>
+Mình làm một hiệu ứng sương giá lan trên cửa sổ khi bạn nhấp, chạm hoặc vuốt qua mặt kính.
+
 Mình làm hai kiểu, **băng mờ** và **băng trong**.
 
-[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=vi)
+**[Thử v45](https://wow2658.github.io/winter-train-frost/?lang=vi)**
 
 Nhìn thì đơn giản, nhưng đến giờ mình vẫn chưa làm được chỉ với một cú nhấp… Cuối cùng phải sửa tới 50 lần.
 
-Để thử trên máy, tải kho mã nguồn rồi mở [index.html](index.html) bằng trình duyệt. Các bản trước nằm trong [thư mục versions](versions/).
+Để thử trên máy, tải kho mã nguồn rồi mở [index.html](index.html) bằng trình duyệt. Các bản trước nằm trong thư mục [versions](versions/).
 
 ## Nhật ký phát triển
 
@@ -33,7 +34,7 @@ Cửa sổ vòm và hiệu ứng sương giá đầu tiên, bắt đầu làm tr
 
 **[Thử v2](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v2)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v2)
+[Ghi chép tiếng Hàn](README.md#v2)
 
 #### v3
 
@@ -43,7 +44,7 @@ Sương giá không còn biến mất khi chạm trong lúc tan băng. Nhánh m�
 
 **[Thử v3](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v3)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v3)
+[Ghi chép tiếng Hàn](README.md#v3)
 
 #### v4
 
@@ -53,7 +54,7 @@ Băng lan từ khung vào trong và lấp vùng trong ở giữa.
 
 **[Thử v4](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v4)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v4)
+[Ghi chép tiếng Hàn](README.md#v4)
 
 #### v5
 
@@ -63,7 +64,7 @@ Vân băng cận cảnh vẫn cho thấy mặt trăng và ánh sáng ấm xuyên
 
 **[Thử v5](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v5)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v5)
+[Ghi chép tiếng Hàn](README.md#v5)
 
 #### v6
 
@@ -73,7 +74,7 @@ Ba lớp tách riêng nhánh đang mọc, màng băng mỏng và băng dày.
 
 **[Thử v6](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v6)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v6)
+[Ghi chép tiếng Hàn](README.md#v6)
 
 ##### Các thử nghiệm giữa v6 và v7
 
@@ -85,7 +86,7 @@ Nhánh và lớp băng mỏng xuất hiện cùng lúc. Băng dày phủ lên nh
 
 **[Thử Thử nghiệm các lớp](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=layer-study)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#3층-시안)
+[Ghi chép tiếng Hàn](README.md#3층-시안)
 
 ###### Thử nghiệm tốc độ và chi tiết
 
@@ -95,7 +96,7 @@ Sương giá lan nhanh hơn, đồng thời khôi phục một phần tinh thể
 
 **[Thử Thử nghiệm tốc độ và chi tiết](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=mid-study)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#속도디테일-중간-시안)
+[Ghi chép tiếng Hàn](README.md#속도디테일-중간-시안)
 
 ###### Thử nghiệm rìa đóng băng
 
@@ -105,7 +106,7 @@ Tốc độ lan thay đổi theo hướng. Lớp băng mỏng xuất hiện ở 
 
 **[Thử Thử nghiệm rìa đóng băng](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=front-study)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#결빙-전선-시안)
+[Ghi chép tiếng Hàn](README.md#결빙-전선-시안)
 
 ###### Thử nghiệm mọc đồng thời
 
@@ -115,7 +116,7 @@ Nhánh và lớp băng mỏng được vẽ trong cùng một khung hình.
 
 **[Thử Thử nghiệm mọc đồng thời](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=sync-study)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#동시-시작-시안)
+[Ghi chép tiếng Hàn](README.md#동시-시작-시안)
 
 #### v7
 
@@ -125,7 +126,7 @@ Màng băng lấp các khe. Mỗi lần chạm tạo hình khác nhau và khung 
 
 **[Thử v7](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v7)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v7)
+[Ghi chép tiếng Hàn](README.md#v7)
 
 ### v8–v16 · Cửa sổ tàu và rìa băng lan liền mạch
 
@@ -137,7 +138,7 @@ Nhánh đầu mọc dài hơn và màng băng ban đầu phủ rộng hơn.
 
 **[Thử v8](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v8)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v8)
+[Ghi chép tiếng Hàn](README.md#v8)
 
 #### v9
 
@@ -147,7 +148,7 @@ Màng băng vuông được thay bằng các đường cong khác nhau giữa nh
 
 **[Thử v9](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v9)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v9)
+[Ghi chép tiếng Hàn](README.md#v9)
 
 #### v10
 
@@ -157,7 +158,7 @@ Màng băng vuông được thay bằng các đường cong khác nhau giữa nh
 
 **[Thử v10](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v10)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v10)
+[Ghi chép tiếng Hàn](README.md#v10)
 
 #### v11
 
@@ -167,7 +168,7 @@ Màng băng vuông được thay bằng các đường cong khác nhau giữa nh
 
 **[Thử v11](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v11)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v11)
+[Ghi chép tiếng Hàn](README.md#v11)
 
 #### v12
 
@@ -177,7 +178,7 @@ Màng băng vuông được thay bằng các đường cong khác nhau giữa nh
 
 **[Thử v12](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v12)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v12)
+[Ghi chép tiếng Hàn](README.md#v12)
 
 #### v13
 
@@ -187,7 +188,7 @@ Bỏ các nhánh mọc theo lịch ở ô lân cận. Lần chạm đầu tiên 
 
 **[Thử v13](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v13)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v13)
+[Ghi chép tiếng Hàn](README.md#v13)
 
 #### v14
 
@@ -197,7 +198,7 @@ Hai đợt khởi đầu tưởng như tách rời được gộp thành một r
 
 **[Thử v14](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v14)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v14)
+[Ghi chép tiếng Hàn](README.md#v14)
 
 #### v15
 
@@ -207,7 +208,7 @@ Vài đầu nhọn ngắn nhô ra khỏi rìa băng tròn.
 
 **[Thử v15](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v15)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v15)
+[Ghi chép tiếng Hàn](README.md#v15)
 
 #### v16
 
@@ -217,7 +218,7 @@ Thử đầu nhánh dài và sáng hơn, giảm nhánh mọc xa. Sau khi so sán
 
 **[Thử v16](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v16)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v16)
+[Ghi chép tiếng Hàn](README.md#v16)
 
 ### v17–v25 · Bề mặt băng, tan băng và các nhánh nối nhau
 
@@ -229,7 +230,7 @@ Trở lại hình dạng v15, thêm vân khô và nhám cho phần băng đã đ
 
 **[Thử v17](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v17)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v17)
+[Ghi chép tiếng Hàn](README.md#v17)
 
 #### v18
 
@@ -239,7 +240,7 @@ Rìa vẫn trong, bên trong nhám hơn và ánh đèn nhà ga vẫn xuyên qua.
 
 **[Thử v18](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v18)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v18)
+[Ghi chép tiếng Hàn](README.md#v18)
 
 #### v19
 
@@ -249,7 +250,7 @@ Tan băng bớt giống tua ngược, nhưng lớp băng vẫn có vẻ mờ đi
 
 **[Thử v19](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v19)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v19)
+[Ghi chép tiếng Hàn](README.md#v19)
 
 #### v20
 
@@ -259,7 +260,7 @@ Băng bắt đầu tan ở nhiều điểm và lớp mỏng thứ hai hiện lâ
 
 **[Thử v20](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v20)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v20)
+[Ghi chép tiếng Hàn](README.md#v20)
 
 #### v21
 
@@ -269,7 +270,7 @@ Thay đổi vùng tan và đường viền để giảm họa tiết chéo lặp
 
 **[Thử v21](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v21)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v21)
+[Ghi chép tiếng Hàn](README.md#v21)
 
 #### v22
 
@@ -279,7 +280,7 @@ Vân RGB kết hợp các mảng băng góc cạnh và mật độ sương giá 
 
 **[Thử v22](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v22)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v22)
+[Ghi chép tiếng Hàn](README.md#v22)
 
 #### v23
 
@@ -289,7 +290,7 @@ Tinh thể mọc riêng lẻ và cuối cùng trông như những hạt nhỏ.
 
 **[Thử v23](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v23)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v23)
+[Ghi chép tiếng Hàn](README.md#v23)
 
 #### v24
 
@@ -299,7 +300,7 @@ Sương giá mọc từ đầu và mắt của những nhánh đã có.
 
 **[Thử v24](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v24)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v24)
+[Ghi chép tiếng Hàn](README.md#v24)
 
 #### v25
 
@@ -309,7 +310,7 @@ Thời điểm màng băng chạm tới giữ đầu nhánh gần rìa băng.
 
 **[Thử v25](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v25)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v25)
+[Ghi chép tiếng Hàn](README.md#v25)
 
 ### v26–v33 · Phản ứng khi chạm và bề mặt băng
 
@@ -321,7 +322,7 @@ Công tắc cho phép so sánh đóng băng một phần với lan liên tục.
 
 **[Thử v26](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v26)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v26)
+[Ghi chép tiếng Hàn](README.md#v26)
 
 #### v27
 
@@ -331,7 +332,7 @@ Sửa các mảng băng xuất hiện đột ngột khi chạm gần nhau. Băng
 
 **[Thử v27](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v27)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v27)
+[Ghi chép tiếng Hàn](README.md#v27)
 
 #### v28
 
@@ -341,7 +342,7 @@ Nhà ga và cây cối rõ hơn. Nhánh mới có màu trắng rồi nhạt dầ
 
 **[Thử v28](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v28)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v28)
+[Ghi chép tiếng Hàn](README.md#v28)
 
 #### v29
 
@@ -351,7 +352,7 @@ Các đốm sáng rời hợp thành một rìa gồ ghề. Thêm vân sương b
 
 **[Thử v29](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v29)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v29)
+[Ghi chép tiếng Hàn](README.md#v29)
 
 #### v30
 
@@ -361,7 +362,7 @@ Băng dày tán xạ ánh sáng rộng hơn, làm đổi cảnh nhìn qua kính.
 
 **[Thử v30](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v30)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v30)
+[Ghi chép tiếng Hàn](README.md#v30)
 
 #### v31
 
@@ -371,7 +372,7 @@ Băng dày tán xạ ánh sáng rộng hơn, làm đổi cảnh nhìn qua kính.
 
 **[Thử v31](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v31)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v31)
+[Ghi chép tiếng Hàn](README.md#v31)
 
 #### v32
 
@@ -381,7 +382,7 @@ Rìa lan phát sáng xanh. Vân v22 kết lại một lúc sau khi rìa đi qua.
 
 **[Thử v32](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v32)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v32)
+[Ghi chép tiếng Hàn](README.md#v32)
 
 #### v33
 
@@ -391,7 +392,7 @@ Tinh thể kết dọc theo nhánh, để lại kim mảnh và vết khía ở r
 
 **[Thử v33](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v33)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v33)
+[Ghi chép tiếng Hàn](README.md#v33)
 
 ### v34–v40 · Bông tuyết và bố cục thích ứng
 
@@ -403,7 +404,7 @@ Tinh thể dễ thấy hơn khi kết lại và bông tuyết đầu tiên có t
 
 **[Thử v34](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v34)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v34)
+[Ghi chép tiếng Hàn](README.md#v34)
 
 #### v35
 
@@ -413,7 +414,7 @@ Bông tuyết đầu tiên sáng lâu hơn rồi nhạt dần.
 
 **[Thử v35](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v35)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v35)
+[Ghi chép tiếng Hàn](README.md#v35)
 
 #### v36
 
@@ -423,7 +424,7 @@ Bông tuyết đầu tiên mọc qua từng mắt nhánh và để lại dấu m
 
 **[Thử v36](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v36)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v36)
+[Ghi chép tiếng Hàn](README.md#v36)
 
 #### v37
 
@@ -433,7 +434,7 @@ Dùng vân gốc ở kích thước đầy đủ để thấy rõ các mảng b�
 
 **[Thử v37](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v37)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v37)
+[Ghi chép tiếng Hàn](README.md#v37)
 
 #### v38
 
@@ -443,7 +444,7 @@ Có thể đổi giữa băng mờ và băng trong trên cùng cửa sổ đã �
 
 **[Thử v38](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v38)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v38)
+[Ghi chép tiếng Hàn](README.md#v38)
 
 #### v39
 
@@ -453,7 +454,7 @@ Có thể đổi giữa băng mờ và băng trong trên cùng cửa sổ đã �
 
 **[Thử v39](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v39)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v39)
+[Ghi chép tiếng Hàn](README.md#v39)
 
 #### v40
 
@@ -463,7 +464,7 @@ Khi băng lan chậm lại, những nhánh sương ngắn mọc ở rìa.
 
 **[Thử v40](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v40)**
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v40)
+[Ghi chép tiếng Hàn](README.md#v40)
 
 ### v41–v46 · Tiếng băng rạn
 
@@ -476,7 +477,7 @@ Rìa có thêm nhánh nhỏ. Thêm âm thanh khi chạm, mọc nhánh, đóng b�
 **[Thử v41](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v41)**\
 [Rìa băng phát triển kèm âm thanh](previews/winter-train-v41-edge-with-sound.mp4)
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v41)
+[Ghi chép tiếng Hàn](README.md#v41)
 
 #### v42
 
@@ -487,7 +488,7 @@ Khi rìa phát triển, dùng tiếng băng rạn từ bản âm thanh số 09.
 **[Thử v42](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v42)**\
 [Đoạn âm thanh gốc](previews/winter-train-v42-ice-track09-preview.wav)
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v42)
+[Ghi chép tiếng Hàn](README.md#v42)
 
 #### v43
 
@@ -498,7 +499,7 @@ Bông tuyết đầu tiên và rìa mọc muộn mỗi bên dùng sáu đoạn k
 **[Thử v43](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v43)**\
 [Tiếng rạn lúc đầu và ở rìa](previews/winter-train-v43-ice-variations.wav)
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v43)
+[Ghi chép tiếng Hàn](README.md#v43)
 
 #### v44
 
@@ -509,7 +510,7 @@ Bông tuyết đầu tiên và rìa mọc muộn mỗi bên dùng sáu đoạn k
 **[Thử v44](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v44)**\
 [Chạm một lần và chạm liên tiếp](previews/winter-train-v44-ice-rapid-clicks.wav)
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v44)
+[Ghi chép tiếng Hàn](README.md#v44)
 
 #### v45
 
@@ -518,9 +519,9 @@ Bông tuyết đầu tiên và rìa mọc muộn mỗi bên dùng sáu đoạn k
 **Phiên bản được chọn.** Tiếng rạn kéo dài khi sương giá lan, rồi chuyển thành âm nhẹ hơn ở rìa.
 
 **[Thử v45](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v45)**\
-[Toàn bộ âm thanh sau một lần chạm](previews/winter-train-v45-freezing-growth.wav)
+[Âm thanh sau một lần chạm](previews/winter-train-v45-freezing-growth.wav)
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v45)
+[Ghi chép tiếng Hàn](README.md#v45)
 
 #### v46
 
@@ -529,15 +530,18 @@ Bông tuyết đầu tiên và rìa mọc muộn mỗi bên dùng sáu đoạn k
 Thử tiếng rạn không đều, thưa dần khi băng lan chậm. Sau khi so sánh, giữ v45.
 
 **[Thử v46](https://wow2658.github.io/winter-train-frost/play/?lang=vi&v=v46)**\
-[So sánh âm thanh · v46 bắt đầu ở giây 8,6](previews/winter-train-v45-v46-audio-comparison.wav)
+[So sánh âm thanh · v46 từ 8,6 giây](previews/winter-train-v45-v46-audio-comparison.wav)
 
-[Đọc ghi chép phát triển bằng tiếng Hàn](README.md#v46)
+[Ghi chép tiếng Hàn](README.md#v46)
 
 ## Giấy phép
 
-Mã dự án được phát hành theo [Giấy phép MIT](LICENSE). [Ghi công và phạm vi sử dụng](NOTICE.md) nêu nguồn và điều kiện sử dụng hình ảnh, âm thanh trong các tệp HTML.
+Mã dự án được phát hành theo giấy phép [MIT](LICENSE). [Ghi công và phạm vi sử dụng](NOTICE.md) nêu nguồn và điều kiện sử dụng hình ảnh, âm thanh trong các tệp HTML.
 
 ## Ghi công
 
-- Tiếng băng rạn dùng các đoạn đã chỉnh sửa từ bản âm thanh số 09 của ALL SOUND EFFECT. [Video của tác giả](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [Thư mục tải xuống gốc](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
-- Hình nền nhà ga và vân băng được tạo trong quá trình phát triển. [Hình nền và vân băng](assets/)
+- Tiếng băng rạn dùng các đoạn đã chỉnh sửa từ bản âm thanh số 09 của ALL SOUND EFFECT.\
+  [Video của tác giả](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s)\
+  [Thư mục tải xuống gốc](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
+- Hình nền nhà ga và vân băng được tạo trong quá trình phát triển.\
+  [Hình nền và vân băng](assets/)

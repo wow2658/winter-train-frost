@@ -5,15 +5,16 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-- [Probar las 45 versiones y las 4 pruebas](https://wow2658.github.io/winter-train-frost/play/?lang=es)
-- [Registro de desarrollo de v2 a v46](#registro-de-desarrollo)
+- [Probar las 49 variantes](https://wow2658.github.io/winter-train-frost/play/?lang=es)
+- [Registro de desarrollo](#registro-de-desarrollo)
 
 ![Ventana del tren en un móvil, un plegable, una tableta y un ordenador](previews/winter-train-v39-responsive.png)
 
-Hice un efecto de escarcha que se extiende por la ventana al hacer clic, tocarla o deslizar el dedo sobre el cristal.<br>
+Hice un efecto de escarcha que se extiende por la ventana al hacer clic, tocarla o deslizar el dedo sobre el cristal.
+
 Hice dos versiones, una de **hielo mate** y otra de **hielo transparente**.
 
-[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=es)
+**[Probar v45](https://wow2658.github.io/winter-train-frost/?lang=es)**
 
 Parece sencillo, pero todavía no consigo hacerlo con un solo clic… Al final lo retoqué 50 veces.
 
@@ -33,7 +34,7 @@ La primera ventana arqueada con escarcha, empezada en el metro.
 
 **[Probar v2](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v2)**
 
-[Leer las notas de desarrollo en coreano](README.md#v2)
+[Notas en coreano](README.md#v2)
 
 #### v3
 
@@ -43,7 +44,7 @@ La escarcha ya no desaparece al tocar durante el deshielo. Las ramas crecen dond
 
 **[Probar v3](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v3)**
 
-[Leer las notas de desarrollo en coreano](README.md#v3)
+[Notas en coreano](README.md#v3)
 
 #### v4
 
@@ -53,7 +54,7 @@ El hielo avanza del marco hacia dentro hasta cerrar el claro central.
 
 **[Probar v4](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v4)**
 
-[Leer las notas de desarrollo en coreano](README.md#v4)
+[Notas en coreano](README.md#v4)
 
 #### v5
 
@@ -63,7 +64,7 @@ Una textura de hielo en primer plano deja ver la luna y la luz cálida a través
 
 **[Probar v5](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v5)**
 
-[Leer las notas de desarrollo en coreano](README.md#v5)
+[Notas en coreano](README.md#v5)
 
 #### v6
 
@@ -73,7 +74,7 @@ Tres capas separan las ramas que crecen, la película fina y el hielo grueso.
 
 **[Probar v6](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v6)**
 
-[Leer las notas de desarrollo en coreano](README.md#v6)
+[Notas en coreano](README.md#v6)
 
 ##### Pruebas entre v6 y v7
 
@@ -85,7 +86,7 @@ Las ramas y la película fina arrancan juntas. El hielo grueso cubre las ramas l
 
 **[Probar Prueba de capas](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=layer-study)**
 
-[Leer las notas de desarrollo en coreano](README.md#3층-시안)
+[Notas en coreano](README.md#3층-시안)
 
 ###### Prueba de velocidad y detalle
 
@@ -93,9 +94,9 @@ Las ramas y la película fina arrancan juntas. El hielo grueso cubre las ramas l
 
 La escarcha se extiende más deprisa y recupera parte de los cristales diagonales y los detalles junto a las luces.
 
-**[Probar Prueba de velocidad y detalle](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=mid-study)**
+**[Probar ritmo y detalle](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=mid-study)**
 
-[Leer las notas de desarrollo en coreano](README.md#속도디테일-중간-시안)
+[Notas en coreano](README.md#속도디테일-중간-시안)
 
 ###### Prueba del frente de hielo
 
@@ -105,7 +106,7 @@ La velocidad varía según la dirección. La película fina nace en la base de l
 
 **[Probar Prueba del frente de hielo](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=front-study)**
 
-[Leer las notas de desarrollo en coreano](README.md#결빙-전선-시안)
+[Notas en coreano](README.md#결빙-전선-시안)
 
 ###### Prueba de crecimiento simultáneo
 
@@ -113,9 +114,9 @@ La velocidad varía según la dirección. La película fina nace en la base de l
 
 Las ramas y la película fina se dibujan en el mismo fotograma.
 
-**[Probar Prueba de crecimiento simultáneo](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=sync-study)**
+**[Probar el inicio simultáneo](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=sync-study)**
 
-[Leer las notas de desarrollo en coreano](README.md#동시-시작-시안)
+[Notas en coreano](README.md#동시-시작-시안)
 
 #### v7
 
@@ -125,7 +126,7 @@ Una película rellena los huecos. Cada toque crea otra forma y aparece la estaci
 
 **[Probar v7](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v7)**
 
-[Leer las notas de desarrollo en coreano](README.md#v7)
+[Notas en coreano](README.md#v7)
 
 ### v8–v16 · La ventana del tren y un frente continuo
 
@@ -137,7 +138,7 @@ Las primeras ramas son más largas y la película inicial cubre más cristal.
 
 **[Probar v8](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v8)**
 
-[Leer las notas de desarrollo en coreano](README.md#v8)
+[Notas en coreano](README.md#v8)
 
 #### v9
 
@@ -147,7 +148,7 @@ La película pierde su forma cuadrada y dibuja curvas distintas entre las ramas.
 
 **[Probar v9](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v9)**
 
-[Leer las notas de desarrollo en coreano](README.md#v9)
+[Notas en coreano](README.md#v9)
 
 #### v10
 
@@ -157,7 +158,7 @@ La luz recorre una vez el espacio entre las ramas y deja una película fina.
 
 **[Probar v10](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v10)**
 
-[Leer las notas de desarrollo en coreano](README.md#v10)
+[Notas en coreano](README.md#v10)
 
 #### v11
 
@@ -167,7 +168,7 @@ El brillo se separa de la película para apagarse primero.
 
 **[Probar v11](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v11)**
 
-[Leer las notas de desarrollo en coreano](README.md#v11)
+[Notas en coreano](README.md#v11)
 
 #### v12
 
@@ -177,7 +178,7 @@ Se sincroniza el brillo. Al seguir dos segundos de la animación aparecen ramas 
 
 **[Probar v12](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v12)**
 
-[Leer las notas de desarrollo en coreano](README.md#v12)
+[Notas en coreano](README.md#v12)
 
 #### v13
 
@@ -187,7 +188,7 @@ Se quitan los brotes programados en celdas vecinas. El primer toque determina la
 
 **[Probar v13](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v13)**
 
-[Leer las notas de desarrollo en coreano](README.md#v13)
+[Notas en coreano](README.md#v13)
 
 #### v14
 
@@ -197,7 +198,7 @@ Los dos arranques aparentes se funden en un frente continuo de hielo.
 
 **[Probar v14](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v14)**
 
-[Leer las notas de desarrollo en coreano](README.md#v14)
+[Notas en coreano](README.md#v14)
 
 #### v15
 
@@ -207,7 +208,7 @@ Unas puntas cortas y afiladas sobresalen del borde redondeado.
 
 **[Probar v15](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v15)**
 
-[Leer las notas de desarrollo en coreano](README.md#v15)
+[Notas en coreano](README.md#v15)
 
 #### v16
 
@@ -217,7 +218,7 @@ Se prueban puntas más largas y brillantes y menos brotes lejanos. Tras comparar
 
 **[Probar v16](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v16)**
 
-[Leer las notas de desarrollo en coreano](README.md#v16)
+[Notas en coreano](README.md#v16)
 
 ### v17–v25 · Superficie, deshielo y ramas conectadas
 
@@ -229,7 +230,7 @@ Vuelve la forma de v15 y el hielo antiguo gana un grano seco y áspero.
 
 **[Probar v17](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v17)**
 
-[Leer las notas de desarrollo en coreano](README.md#v17)
+[Notas en coreano](README.md#v17)
 
 #### v18
 
@@ -239,7 +240,7 @@ El borde queda claro y el interior se vuelve áspero sin ocultar la luz de la es
 
 **[Probar v18](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v18)**
 
-[Leer las notas de desarrollo en coreano](README.md#v18)
+[Notas en coreano](README.md#v18)
 
 #### v19
 
@@ -249,7 +250,7 @@ El deshielo parece menos una animación al revés, aunque el hielo aún se desva
 
 **[Probar v19](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v19)**
 
-[Leer las notas de desarrollo en coreano](README.md#v19)
+[Notas en coreano](README.md#v19)
 
 #### v20
 
@@ -259,7 +260,7 @@ El deshielo empieza en varios puntos y la segunda capa fina se ve durante más t
 
 **[Probar v20](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v20)**
 
-[Leer las notas de desarrollo en coreano](README.md#v20)
+[Notas en coreano](README.md#v20)
 
 #### v21
 
@@ -269,7 +270,7 @@ Se varían las zonas de deshielo y el contorno para romper las diagonales repeti
 
 **[Probar v21](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v21)**
 
-[Leer las notas de desarrollo en coreano](README.md#v21)
+[Notas en coreano](README.md#v21)
 
 #### v22
 
@@ -279,7 +280,7 @@ Una textura RGB combina placas angulosas y densidad de escarcha para variar el h
 
 **[Probar v22](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v22)**
 
-[Leer las notas de desarrollo en coreano](README.md#v22)
+[Notas en coreano](README.md#v22)
 
 #### v23
 
@@ -289,7 +290,7 @@ Crecen cristales separados y el resultado parece un puñado de granos.
 
 **[Probar v23](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v23)**
 
-[Leer las notas de desarrollo en coreano](README.md#v23)
+[Notas en coreano](README.md#v23)
 
 #### v24
 
@@ -299,7 +300,7 @@ La escarcha nace en las puntas y uniones de las ramas existentes.
 
 **[Probar v24](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v24)**
 
-[Leer las notas de desarrollo en coreano](README.md#v24)
+[Notas en coreano](README.md#v24)
 
 #### v25
 
@@ -309,7 +310,7 @@ La llegada de la película mantiene las puntas cerca del borde del hielo.
 
 **[Probar v25](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v25)**
 
-[Leer las notas de desarrollo en coreano](README.md#v25)
+[Notas en coreano](README.md#v25)
 
 ### v26–v33 · Respuesta al toque y acabados del hielo
 
@@ -321,7 +322,7 @@ Un selector permite comparar la congelación parcial y la propagación continua.
 
 **[Probar v26](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v26)**
 
-[Leer las notas de desarrollo en coreano](README.md#v26)
+[Notas en coreano](README.md#v26)
 
 #### v27
 
@@ -331,7 +332,7 @@ Se corrigen las manchas que saltaban con toques cercanos. El hielo se extiende y
 
 **[Probar v27](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v27)**
 
-[Leer las notas de desarrollo en coreano](README.md#v27)
+[Notas en coreano](README.md#v27)
 
 #### v28
 
@@ -341,7 +342,7 @@ La estación y los árboles se ven más claros. Las ramas nuevas son blancas y l
 
 **[Probar v28](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v28)**
 
-[Leer las notas de desarrollo en coreano](README.md#v28)
+[Notas en coreano](README.md#v28)
 
 #### v29
 
@@ -351,7 +352,7 @@ Los destellos sueltos forman un solo frente irregular. Cerca de las luces se añ
 
 **[Probar v29](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v29)**
 
-[Leer las notas de desarrollo en coreano](README.md#v29)
+[Notas en coreano](README.md#v29)
 
 #### v30
 
@@ -361,7 +362,7 @@ El hielo grueso dispersa más la luz y cambia la vista a través del cristal.
 
 **[Probar v30](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v30)**
 
-[Leer las notas de desarrollo en coreano](README.md#v30)
+[Notas en coreano](README.md#v30)
 
 #### v31
 
@@ -371,7 +372,7 @@ La luz sigue siendo suave y los puntos brillantes pasan a ser vetas finas y cont
 
 **[Probar v31](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v31)**
 
-[Leer las notas de desarrollo en coreano](README.md#v31)
+[Notas en coreano](README.md#v31)
 
 #### v32
 
@@ -381,7 +382,7 @@ El frente brilla en azul. La textura de v22 se asienta poco después de su paso.
 
 **[Probar v32](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v32)**
 
-[Leer las notas de desarrollo en coreano](README.md#v32)
+[Notas en coreano](README.md#v32)
 
 #### v33
 
@@ -391,7 +392,7 @@ Los cristales se asientan sobre las ramas y dejan agujas finas y pequeñas muesc
 
 **[Probar v33](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v33)**
 
-[Leer las notas de desarrollo en coreano](README.md#v33)
+[Notas en coreano](README.md#v33)
 
 ### v34–v40 · Copos de nieve y pantallas adaptables
 
@@ -403,7 +404,7 @@ Los cristales se ven mejor al asentarse y el primer copo gana más ramificacione
 
 **[Probar v34](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v34)**
 
-[Leer las notas de desarrollo en coreano](README.md#v34)
+[Notas en coreano](README.md#v34)
 
 #### v35
 
@@ -413,7 +414,7 @@ El primer copo conserva el brillo más tiempo y se apaga despacio.
 
 **[Probar v35](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v35)**
 
-[Leer las notas de desarrollo en coreano](README.md#v35)
+[Notas en coreano](README.md#v35)
 
 #### v36
 
@@ -423,7 +424,7 @@ El primer copo crece de nudo en nudo y deja una huella leve cuando se apaga.
 
 **[Probar v36](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v36)**
 
-[Leer las notas de desarrollo en coreano](README.md#v36)
+[Notas en coreano](README.md#v36)
 
 #### v37
 
@@ -433,7 +434,7 @@ La textura original a tamaño completo deja ver las placas de hielo y sus bordes
 
 **[Probar v37](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v37)**
 
-[Leer las notas de desarrollo en coreano](README.md#v37)
+[Notas en coreano](README.md#v37)
 
 #### v38
 
@@ -443,7 +444,7 @@ Se puede alternar entre hielo mate y transparente en la misma ventana congelada.
 
 **[Probar v38](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v38)**
 
-[Leer las notas de desarrollo en coreano](README.md#v38)
+[Notas en coreano](README.md#v38)
 
 #### v39
 
@@ -453,7 +454,7 @@ Los controles se adaptan a móviles, plegables, tabletas y ordenadores. Al girar
 
 **[Probar v39](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v39)**
 
-[Leer las notas de desarrollo en coreano](README.md#v39)
+[Notas en coreano](README.md#v39)
 
 #### v40
 
@@ -463,7 +464,7 @@ Al frenarse el hielo, crecen ramas cortas de escarcha en el borde.
 
 **[Probar v40](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v40)**
 
-[Leer las notas de desarrollo en coreano](README.md#v40)
+[Notas en coreano](README.md#v40)
 
 ### v41–v46 · Sonidos del hielo al crujir
 
@@ -476,7 +477,7 @@ El borde gana puntas finas. Se añaden sonidos de toque, crecimiento, congelaci�
 **[Probar v41](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v41)**\
 [Crecimiento del borde con sonido](previews/winter-train-v41-edge-with-sound.mp4)
 
-[Leer las notas de desarrollo en coreano](README.md#v41)
+[Notas en coreano](README.md#v41)
 
 #### v42
 
@@ -487,7 +488,7 @@ El crecimiento del borde usa el crujido de hielo de la pista 09.
 **[Probar v42](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v42)**\
 [Fragmento del sonido original](previews/winter-train-v42-ice-track09-preview.wav)
 
-[Leer las notas de desarrollo en coreano](README.md#v42)
+[Notas en coreano](README.md#v42)
 
 #### v43
 
@@ -498,7 +499,7 @@ El primer copo y el borde tardío usan seis recortes distintos de la misma graba
 **[Probar v43](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v43)**\
 [Crujidos iniciales y tardíos](previews/winter-train-v43-ice-variations.wav)
 
-[Leer las notas de desarrollo en coreano](README.md#v43)
+[Notas en coreano](README.md#v43)
 
 #### v44
 
@@ -509,7 +510,7 @@ Los toques rápidos se pisan menos. El silencio durante el crecimiento hace que 
 **[Probar v44](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v44)**\
 [Toques aislados y seguidos](previews/winter-train-v44-ice-rapid-clicks.wav)
 
-[Leer las notas de desarrollo en coreano](README.md#v44)
+[Notas en coreano](README.md#v44)
 
 #### v45
 
@@ -520,7 +521,7 @@ Los toques rápidos se pisan menos. El silencio durante el crecimiento hace que 
 **[Probar v45](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v45)**\
 [Sonido completo tras un toque](previews/winter-train-v45-freezing-growth.wav)
 
-[Leer las notas de desarrollo en coreano](README.md#v45)
+[Notas en coreano](README.md#v45)
 
 #### v46
 
@@ -529,15 +530,18 @@ Los toques rápidos se pisan menos. El silencio durante el crecimiento hace que 
 Se prueban crujidos irregulares que se espacian al frenarse el crecimiento. Tras comparar, se mantiene v45.
 
 **[Probar v46](https://wow2658.github.io/winter-train-frost/play/?lang=es&v=v46)**\
-[Comparación de audio · v46 empieza en 8,6 s](previews/winter-train-v45-v46-audio-comparison.wav)
+[Comparar audio · v46 desde 8,6 s](previews/winter-train-v45-v46-audio-comparison.wav)
 
-[Leer las notas de desarrollo en coreano](README.md#v46)
+[Notas en coreano](README.md#v46)
 
 ## Licencia
 
-El código se publica con la [licencia MIT](LICENSE). El [aviso de créditos y uso](NOTICE.md) recoge las fuentes y las condiciones de las imágenes y los sonidos incluidos en los archivos HTML.
+El código se publica con la licencia [MIT](LICENSE). El [aviso de créditos y uso](NOTICE.md) recoge las fuentes y las condiciones de las imágenes y los sonidos incluidos en los archivos HTML.
 
 ## Créditos
 
-- Los crujidos usan fragmentos editados de la pista 09 de ALL SOUND EFFECT. [Vídeo del autor](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [Carpeta de descarga original](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
-- El fondo de la estación y las texturas de hielo se crearon durante el desarrollo. [Fondo y texturas](assets/)
+- Los crujidos usan fragmentos editados de la pista 09 de ALL SOUND EFFECT.\
+  [Vídeo del autor](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s)\
+  [Carpeta de descarga original](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
+- El fondo de la estación y las texturas de hielo se crearon durante el desarrollo.\
+  [Fondo y texturas](assets/)

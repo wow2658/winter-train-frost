@@ -5,19 +5,20 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-- [45 Versionen und 4 Prototypen ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de)
-- [Entwicklungsjournal von v2 bis v46](#entwicklungsjournal)
+- [49 Varianten ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de)
+- [Entwicklungsjournal](#entwicklungsjournal)
 
 ![Das Zugfenster auf Handy, Faltgerät, Tablet und PC](previews/winter-train-v39-responsive.png)
 
-Ich habe einen Effekt gebaut, bei dem sich Reif auf der Scheibe ausbreitet, wenn man darauf klickt, sie antippt oder darüberstreicht.<br>
+Ich habe einen Effekt gebaut, bei dem sich Reif auf der Scheibe ausbreitet, wenn man darauf klickt, sie antippt oder darüberstreicht.
+
 Es gibt zwei Varianten, **mattes Eis** und **klares Eis**.
 
-[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=de)
+**[v45 ausprobieren](https://wow2658.github.io/winter-train-frost/?lang=de)**
 
 Sieht einfach aus, aber mit einem Klick kriege ich das immer noch nicht hin … Ich habe ganze 50 Mal daran gefeilt.
 
-Lade das Repository herunter und öffne [index.html](index.html) im Browser, um das Fenster lokal auszuprobieren. Frühere Versionen liegen im [Ordner versions](versions/).
+Lade das Repository herunter und öffne [index.html](index.html) im Browser, um das Fenster lokal auszuprobieren. Frühere Versionen liegen im Ordner [versions](versions/).
 
 ## Entwicklungsjournal
 
@@ -33,7 +34,7 @@ Das erste Bogenfenster mit Reif, begonnen in der U-Bahn.
 
 **[v2 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v2)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v2)
+[Notizen auf Koreanisch](README.md#v2)
 
 #### v3
 
@@ -43,7 +44,7 @@ Beim Antippen während des Auftauens verschwindet der Reif nicht mehr. Zweige wa
 
 **[v3 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v3)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v3)
+[Notizen auf Koreanisch](README.md#v3)
 
 #### v4
 
@@ -53,7 +54,7 @@ Die Eisfront wandert vom Rahmen nach innen und schließt die klare Mitte.
 
 **[v4 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v4)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v4)
+[Notizen auf Koreanisch](README.md#v4)
 
 #### v5
 
@@ -63,7 +64,7 @@ Eine Nahaufnahme dient als Eistextur. Mond und warmes Licht bleiben durch das di
 
 **[v5 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v5)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v5)
+[Notizen auf Koreanisch](README.md#v5)
 
 #### v6
 
@@ -73,7 +74,7 @@ Drei Schichten trennen wachsende Zweige, dünnen Eisfilm und dickes Eis.
 
 **[v6 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v6)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v6)
+[Notizen auf Koreanisch](README.md#v6)
 
 ##### Versuche zwischen v6 und v7
 
@@ -85,7 +86,7 @@ Zweige und dünner Eisfilm entstehen gleichzeitig. Dickes Eis bedeckt die große
 
 **[Schichtversuch ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=layer-study)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#3층-시안)
+[Notizen auf Koreanisch](README.md#3층-시안)
 
 ###### Versuch zu Tempo und Details
 
@@ -93,9 +94,9 @@ Zweige und dünner Eisfilm entstehen gleichzeitig. Dickes Eis bedeckt die große
 
 Der Reif breitet sich schneller aus. Einige diagonale Kristalle und Details an den Lichtern kehren zurück.
 
-**[Versuch zu Tempo und Details ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=mid-study)**
+**[Tempo und Details testen](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=mid-study)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#속도디테일-중간-시안)
+[Notizen auf Koreanisch](README.md#속도디테일-중간-시안)
 
 ###### Versuch zur Gefrierfront
 
@@ -103,9 +104,9 @@ Der Reif breitet sich schneller aus. Einige diagonale Kristalle und Details an d
 
 Je nach Richtung ändert sich das Tempo. Der dünne Eisfilm entsteht an den Wurzeln, sobald die Zweige wachsen.
 
-**[Versuch zur Gefrierfront ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=front-study)**
+**[Gefrierfront testen](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=front-study)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#결빙-전선-시안)
+[Notizen auf Koreanisch](README.md#결빙-전선-시안)
 
 ###### Versuch zum gleichzeitigen Wachstum
 
@@ -113,9 +114,9 @@ Je nach Richtung ändert sich das Tempo. Der dünne Eisfilm entsteht an den Wurz
 
 Zweige und dünner Eisfilm werden im selben Einzelbild gezeichnet.
 
-**[Versuch zum gleichzeitigen Wachstum ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=sync-study)**
+**[Synchrones Wachstum testen](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=sync-study)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#동시-시작-시안)
+[Notizen auf Koreanisch](README.md#동시-시작-시안)
 
 #### v7
 
@@ -125,7 +126,7 @@ Ein Eisfilm füllt die Lücken. Jeder Tipp erzeugt eine andere Form, und der Ber
 
 **[v7 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v7)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v7)
+[Notizen auf Koreanisch](README.md#v7)
 
 ### v8–v16 · Das Zugfenster und eine durchgehende Eisfront
 
@@ -137,7 +138,7 @@ Die ersten Zweige werden länger und der anfängliche Eisfilm bedeckt mehr Fläc
 
 **[v8 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v8)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v8)
+[Notizen auf Koreanisch](README.md#v8)
 
 #### v9
 
@@ -147,7 +148,7 @@ Der eckige Eisfilm weicht Kurven, die zwischen den Zweigen unterschiedlich verla
 
 **[v9 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v9)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v9)
+[Notizen auf Koreanisch](README.md#v9)
 
 #### v10
 
@@ -157,7 +158,7 @@ Ein Licht läuft einmal zwischen den Zweigen nach außen und hinterlässt einen 
 
 **[v10 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v10)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v10)
+[Notizen auf Koreanisch](README.md#v10)
 
 #### v11
 
@@ -167,7 +168,7 @@ Das Leuchten wird vom Eisfilm getrennt und klingt zuerst ab.
 
 **[v11 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v11)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v11)
+[Notizen auf Koreanisch](README.md#v11)
 
 #### v12
 
@@ -177,7 +178,7 @@ Das Leuchten läuft synchron. Zwei Sekunden Beobachtung zeigen verspätete Zweig
 
 **[v12 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v12)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v12)
+[Notizen auf Koreanisch](README.md#v12)
 
 #### v13
 
@@ -187,7 +188,7 @@ Geplante Triebe in Nachbarzellen entfallen. Der erste Tipp gibt die Ausbreitung 
 
 **[v13 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v13)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v13)
+[Notizen auf Koreanisch](README.md#v13)
 
 #### v14
 
@@ -197,7 +198,7 @@ Die scheinbaren zwei Starts laufen zu einer durchgehenden Eisfront zusammen.
 
 **[v14 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v14)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v14)
+[Notizen auf Koreanisch](README.md#v14)
 
 #### v15
 
@@ -207,7 +208,7 @@ Einige kurze Reifspitzen ragen über den runden Eisrand hinaus.
 
 **[v15 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v15)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v15)
+[Notizen auf Koreanisch](README.md#v15)
 
 #### v16
 
@@ -217,7 +218,7 @@ Längere, hellere Spitzen und weniger entfernte Triebe werden getestet. Der Verg
 
 **[v16 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v16)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v16)
+[Notizen auf Koreanisch](README.md#v16)
 
 ### v17–v25 · Eisoberfläche, Tauwetter und verbundene Zweige
 
@@ -229,7 +230,7 @@ Die Form von v15 kehrt zurück. Älteres Eis erhält eine raue, trockene Körnun
 
 **[v17 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v17)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v17)
+[Notizen auf Koreanisch](README.md#v17)
 
 #### v18
 
@@ -239,7 +240,7 @@ Der Rand bleibt klar und das Innere wird rau, sodass das Bahnhofslicht durchsche
 
 **[v18 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v18)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v18)
+[Notizen auf Koreanisch](README.md#v18)
 
 #### v19
 
@@ -249,7 +250,7 @@ Das Auftauen wirkt weniger wie Rückspulen. Das Eis verblasst aber noch scheinba
 
 **[v19 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v19)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v19)
+[Notizen auf Koreanisch](README.md#v19)
 
 #### v20
 
@@ -259,7 +260,7 @@ Das Auftauen beginnt an mehreren Stellen. Die dünne zweite Schicht bleibt läng
 
 **[v20 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v20)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v20)
+[Notizen auf Koreanisch](README.md#v20)
 
 #### v21
 
@@ -269,7 +270,7 @@ Unterschiedliche Tauzonen und Konturen lösen das wiederkehrende Diagonalmuster 
 
 **[v21 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v21)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v21)
+[Notizen auf Koreanisch](README.md#v21)
 
 #### v22
 
@@ -279,7 +280,7 @@ Eine RGB-Textur kombiniert kantige Platten und Reifdichte für eine abwechslungs
 
 **[v22 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v22)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v22)
+[Notizen auf Koreanisch](README.md#v22)
 
 #### v23
 
@@ -289,7 +290,7 @@ Einzelne Kristalle wachsen getrennt und sehen schließlich wie kleine Körner au
 
 **[v23 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v23)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v23)
+[Notizen auf Koreanisch](README.md#v23)
 
 #### v24
 
@@ -299,7 +300,7 @@ Der Reif wächst von den Spitzen und Knoten bestehender Zweige aus.
 
 **[v24 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v24)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v24)
+[Notizen auf Koreanisch](README.md#v24)
 
 #### v25
 
@@ -309,7 +310,7 @@ Die Ankunft des Eisfilms hält die Zweigspitzen in der Nähe des Eisrands.
 
 **[v25 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v25)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v25)
+[Notizen auf Koreanisch](README.md#v25)
 
 ### v26–v33 · Antippverhalten und Eisoberflächen
 
@@ -321,7 +322,7 @@ Ein Schalter vergleicht teilweises Gefrieren mit kontinuierlicher Ausbreitung.
 
 **[v26 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v26)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v26)
+[Notizen auf Koreanisch](README.md#v26)
 
 #### v27
 
@@ -331,7 +332,7 @@ Plötzliche Eisflecken bei nahen Tipps werden behoben. Das Eis breitet sich aus 
 
 **[v27 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v27)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v27)
+[Notizen auf Koreanisch](README.md#v27)
 
 #### v28
 
@@ -341,7 +342,7 @@ Bahnhof und Bäume sind klarer. Neue Zweige leuchten weiß und verblassen späte
 
 **[v28 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v28)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v28)
+[Notizen auf Koreanisch](README.md#v28)
 
 #### v29
 
@@ -351,7 +352,7 @@ Einzelne Lichtblitze bilden eine unregelmäßige Front. An den Lichtern kommt Re
 
 **[v29 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v29)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v29)
+[Notizen auf Koreanisch](README.md#v29)
 
 #### v30
 
@@ -361,7 +362,7 @@ Dickes Eis streut das Licht weiter und verändert den Blick durch die Scheibe.
 
 **[v30 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v30)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v30)
+[Notizen auf Koreanisch](README.md#v30)
 
 #### v31
 
@@ -371,7 +372,7 @@ Das Licht bleibt weich. Helle Sprenkel werden zu feinen, durchgehenden Eisrippen
 
 **[v31 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v31)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v31)
+[Notizen auf Koreanisch](README.md#v31)
 
 #### v32
 
@@ -381,7 +382,7 @@ Die Front leuchtet blau. Die Körnung aus v22 setzt sich kurz danach ab.
 
 **[v32 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v32)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v32)
+[Notizen auf Koreanisch](README.md#v32)
 
 #### v33
 
@@ -391,7 +392,7 @@ Kristalle setzen sich an den Zweigen fest. Feine Nadeln und Kerben bleiben am Ra
 
 **[v33 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v33)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v33)
+[Notizen auf Koreanisch](README.md#v33)
 
 ### v34–v40 · Schneeflocken und flexible Layouts
 
@@ -403,7 +404,7 @@ Das Ansetzen der Kristalle ist deutlicher, und die erste Schneeflocke verzweigt 
 
 **[v34 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v34)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v34)
+[Notizen auf Koreanisch](README.md#v34)
 
 #### v35
 
@@ -413,7 +414,7 @@ Die erste Schneeflocke bleibt länger hell und verblasst langsam.
 
 **[v35 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v35)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v35)
+[Notizen auf Koreanisch](README.md#v35)
 
 #### v36
 
@@ -423,7 +424,7 @@ Die erste Schneeflocke wächst von Knoten zu Knoten und hinterlässt beim Verbla
 
 **[v36 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v36)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v36)
+[Notizen auf Koreanisch](README.md#v36)
 
 #### v37
 
@@ -433,7 +434,7 @@ Die Originaltextur in voller Auflösung zeigt Eisplatten und ihre Kanten.
 
 **[v37 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v37)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v37)
+[Notizen auf Koreanisch](README.md#v37)
 
 #### v38
 
@@ -443,7 +444,7 @@ Auf derselben gefrorenen Scheibe kann man zwischen mattem und klarem Eis wechsel
 
 **[v38 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v38)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v38)
+[Notizen auf Koreanisch](README.md#v38)
 
 #### v39
 
@@ -453,7 +454,7 @@ Die Bedienung passt sich an Handys, Faltgeräte, Tablets und PCs an. Beim Drehen
 
 **[v39 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v39)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v39)
+[Notizen auf Koreanisch](README.md#v39)
 
 #### v40
 
@@ -463,7 +464,7 @@ Wenn die Eisfront langsamer wird, wachsen am Rand kurze Reifzweige.
 
 **[v40 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v40)**
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v40)
+[Notizen auf Koreanisch](README.md#v40)
 
 ### v41–v46 · Das Knacken des Eises
 
@@ -476,7 +477,7 @@ Am Rand kommen feine Verzweigungen hinzu. Tippen, Wachstum, Gefrieren und Auftau
 **[v41 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v41)**\
 [Randwachstum mit Ton](previews/winter-train-v41-edge-with-sound.mp4)
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v41)
+[Notizen auf Koreanisch](README.md#v41)
 
 #### v42
 
@@ -485,9 +486,9 @@ Am Rand kommen feine Verzweigungen hinzu. Tippen, Wachstum, Gefrieren und Auftau
 Das Wachstum am Rand verwendet Eisknacken aus Track 09.
 
 **[v42 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v42)**\
-[Ausschnitt aus der Originalaufnahme](previews/winter-train-v42-ice-track09-preview.wav)
+[Originalaufnahme](previews/winter-train-v42-ice-track09-preview.wav)
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v42)
+[Notizen auf Koreanisch](README.md#v42)
 
 #### v43
 
@@ -498,7 +499,7 @@ Für die erste Schneeflocke und das späte Randwachstum werden je sechs Ausschni
 **[v43 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v43)**\
 [Frühes und spätes Eisknacken](previews/winter-train-v43-ice-variations.wav)
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v43)
+[Notizen auf Koreanisch](README.md#v43)
 
 #### v44
 
@@ -509,7 +510,7 @@ Schnelle Tipps überlagern sich weniger. Die Stille beim Wachstum lässt den Tip
 **[v44 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v44)**\
 [Einzelne und schnelle Tipps](previews/winter-train-v44-ice-rapid-clicks.wav)
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v44)
+[Notizen auf Koreanisch](README.md#v44)
 
 #### v45
 
@@ -518,9 +519,9 @@ Schnelle Tipps überlagern sich weniger. Die Stille beim Wachstum lässt den Tip
 **Gewählte Version.** Das Knacken begleitet den wachsenden Reif und geht in ein leiseres Geräusch am Rand über.
 
 **[v45 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v45)**\
-[Komplettes Geräusch nach einem Tipp](previews/winter-train-v45-freezing-growth.wav)
+[Ton nach einem Tipp](previews/winter-train-v45-freezing-growth.wav)
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v45)
+[Notizen auf Koreanisch](README.md#v45)
 
 #### v46
 
@@ -529,9 +530,9 @@ Schnelle Tipps überlagern sich weniger. Die Stille beim Wachstum lässt den Tip
 Unregelmäßiges Knacken wird mit langsamerem Wachstum seltener. Nach dem Vergleich bleibt v45.
 
 **[v46 ausprobieren](https://wow2658.github.io/winter-train-frost/play/?lang=de&v=v46)**\
-[Audiovergleich · v46 beginnt bei 8,6 s](previews/winter-train-v45-v46-audio-comparison.wav)
+[Audiovergleich · v46 ab 8,6 s](previews/winter-train-v45-v46-audio-comparison.wav)
 
-[Entwicklungsnotizen auf Koreanisch lesen](README.md#v46)
+[Notizen auf Koreanisch](README.md#v46)
 
 ## Lizenz
 
@@ -539,5 +540,8 @@ Der Projektcode steht unter der [MIT-Lizenz](LICENSE). Quellen und Nutzungsbedin
 
 ## Quellen
 
-- Das Eisknacken verwendet bearbeitete Ausschnitte aus Track 09 von ALL SOUND EFFECT. [Video des Urhebers](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [Ursprünglicher Downloadordner](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
-- Der Bahnhofshintergrund und die Eistexturen entstanden während der Entwicklung. [Hintergrund und Texturen](assets/)
+- Das Eisknacken verwendet bearbeitete Ausschnitte aus Track 09 von ALL SOUND EFFECT.\
+  [Video des Urhebers](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s)\
+  [Original-Download](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
+- Der Bahnhofshintergrund und die Eistexturen entstanden während der Entwicklung.\
+  [Hintergrund und Texturen](assets/)

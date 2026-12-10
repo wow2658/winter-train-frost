@@ -5,15 +5,16 @@
 [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)\
 [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
-- [体验 45 个版本和 4 个试作](https://wow2658.github.io/winter-train-frost/play/?lang=zh-Hans)
-- [v2 至 v46 的开发记录（韩语）](README.md#개발-기록)
+- [体验 49 个版本与试作](https://wow2658.github.io/winter-train-frost/play/?lang=zh-Hans)
+- [开发记录（韩语）](README.md#개발-기록)
 
 ![手机、折叠屏、平板和电脑上的列车车窗](previews/winter-train-v39-responsive.png)
 
-我做了个车窗结霜特效，点击、轻触或在玻璃上划一下，冰霜就会蔓延开来。<br>
+我做了个车窗结霜特效，点击、轻触或在玻璃上划一下，冰霜就会蔓延开来。
+
 冰做了两种，一种是**雾面冰**，另一种是**透明冰**。
 
-[**wow2658.github.io/winter-train-frost/**](https://wow2658.github.io/winter-train-frost/?lang=zh-Hans)
+**[体验 v45](https://wow2658.github.io/winter-train-frost/?lang=zh-Hans)**
 
 看着挺简单，可到现在还是没法一键搞定……我前前后后改了足足 50 次。
 
@@ -539,5 +540,8 @@
 
 ## 素材来源
 
-- 冰裂声剪辑自 ALL SOUND EFFECT 的 Track 09。 [原作者视频](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [原始下载目录](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
-- 车窗外的背景和冰层纹理是在制作过程中生成并处理的。 [背景和纹理](assets/)
+- 冰裂声剪辑自 ALL SOUND EFFECT 的 Track 09。\
+  [原作者视频](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s)\
+  [原始下载目录](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
+- 车窗外的背景和冰层纹理是在制作过程中生成并处理的。\
+  [背景和纹理](assets/)
