@@ -98,8 +98,8 @@ function renderList() {
   list.replaceChildren(groups);
   list.hidden = matches === 0;
   noResults.hidden = matches > 0;
-  const unit = {ko: '개', en: matches === 1 ? ' result' : ' results', ja: '件', 'zh-Hans': ' 个'};
-  count.textContent = matches + unit[language];
+  count.textContent = FrostLanguage.text(matches === 1 ? '1개' : '{count}개', language)
+    .replace('{count}', matches);
   highlightSelection();
 }
 
