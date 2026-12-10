@@ -66,6 +66,10 @@ v6 と v7 の間に作った4つの試作も体験できます。
 
 [開発記録の全文](DEVLOG.md)には、うまくいかなかったことと変更の理由を、比較画像や音と一緒に残しています。現在の体験版は [index.html](index.html)、当時の HTML は [versions](versions/) にあります。各 HTML をブラウザーで直接開くこともできます。
 
+## ライセンス
+
+プロジェクトのコードは [MIT License](LICENSE) で公開しています。同梱の画像・音源の出典と利用範囲は [クレジットと利用範囲](NOTICE.md) をご覧ください。
+
 ## クレジット
 
 - 氷の効果音には ALL SOUND EFFECT の Track 09 を編集して使用しました。 [制作者の動画](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [配布元フォルダー](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)

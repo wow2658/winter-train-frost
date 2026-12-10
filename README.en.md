@@ -66,6 +66,10 @@ The four studies between v6 and v7 are playable too.
 
 The [full development log](DEVLOG.md) records what went wrong and what changed, with screenshots and audio comparisons. The current demo is in [index.html](index.html) and the original snapshots are in [versions](versions/). You can open each HTML file locally in a browser.
 
+## License
+
+Project code is available under the [MIT License](LICENSE). See [credits and scope](NOTICE.md) for the bundled images and audio.
+
 ## Credits
 
 - The ice sound uses edited excerpts of Track 09 by ALL SOUND EFFECT. [Creator's video](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [Original download folder](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)

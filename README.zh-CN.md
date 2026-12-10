@@ -66,6 +66,10 @@ v6 和 v7 之间制作的四个试作也可以体验。
 
 [完整开发记录](DEVLOG.md)保留了每次尝试、遇到的问题、画面与音效对比。当前体验版是 [index.html](index.html)，历代原始 HTML 在 [versions](versions/) 目录中。也可以在本地直接用浏览器打开。
 
+## 许可证
+
+项目代码使用 [MIT License](LICENSE) 发布。内嵌图像和音频的来源与使用范围见[制作与使用范围](NOTICE.md)。
+
 ## 素材来源
 
 - 冰裂声剪辑自 ALL SOUND EFFECT 的 Track 09。 [原作者视频](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [原始下载目录](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)

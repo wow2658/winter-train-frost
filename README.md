@@ -64,6 +64,10 @@ v6와 v7 사이에 만든 [3층 시안](https://wow2658.github.io/winter-train-f
 
 [개발 기록](DEVLOG.md)에는 각 버전의 시도와 결과, 비교 화면과 음원이 들어 있다. 최종 데모는 [index.html](index.html), 이전 버전은 [versions](versions/)에 있다. 로컬에서는 HTML 파일을 브라우저에서 바로 열 수 있다.
 
+## 라이선스
+
+프로젝트 코드는 [MIT License](LICENSE)로 공개합니다. 이미지와 음원 출처, HTML에 내장된 자료의 이용 범위는 [제작과 이용 범위](NOTICE.md)에 적었습니다.
+
 ## 출처
 
 - 효과음은 ALL SOUND EFFECT / 모두 사운드 이펙트의 얼음 소리 Track 09를 편집해 사용했다. [제작자 영상](https://www.youtube.com/watch?v=OcaoD_MsE1Q&t=81s) · [원본 배포 폴더](https://drive.google.com/drive/folders/1OP3KdueMz8FIaTTN5EKkRZbm5mrVpxXQ)
